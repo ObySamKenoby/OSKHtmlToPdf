@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFrameworks>net48;net10.0</TargetFrameworks>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MSTest" />
+        <PackageReference Include="PdfPig" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\src\OSKHtmlToPdf.Cli\OSKHtmlToPdf.Cli.csproj" />
+    </ItemGroup>
+
+    <!-- Test server and proxy of the library tests, shared as source files for the tests of the network options of the CLI;
+         processes of the browser, for the tests of the batch mode with the browser terminated -->
+    <ItemGroup>
+        <Compile Include="..\OSKHtmlToPdf.Tests\TestSupport\TestServer.cs" Link="TestSupport\Shared\TestServer.cs" />
+        <Compile Include="..\OSKHtmlToPdf.Tests\TestSupport\RecordedRequest.cs" Link="TestSupport\Shared\RecordedRequest.cs" />
+        <Compile Include="..\OSKHtmlToPdf.Tests\TestSupport\TestProxy.cs" Link="TestSupport\Shared\TestProxy.cs" />
+        <Compile Include="..\OSKHtmlToPdf.Tests\TestSupport\ProxyRequest.cs" Link="TestSupport\Shared\ProxyRequest.cs" />
+        <Compile Include="..\OSKHtmlToPdf.Tests\TestSupport\ProcessTree.cs" Link="TestSupport\Shared\ProcessTree.cs" />
+    </ItemGroup>
+
+    <!-- License and notices of the solution, compared with the texts embedded in the program -->
+    <ItemGroup>
+        <None Include="..\..\LICENSE" Link="Root\LICENSE" CopyToOutputDirectory="PreserveNewest" />
+        <None Include="..\..\THIRD-PARTY-NOTICES.txt" Link="Root\THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="PreserveNewest" />
+        <None Include="..\..\THIRD-PARTY-NOTICES-DOTNET.txt" Link="Root\THIRD-PARTY-NOTICES-DOTNET.txt"
+              CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
+
+    <!-- Test pages served by the test server -->
+    <ItemGroup>
+        <None Update="Pages\**\*" CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+    </ItemGroup>
+
+</Project>

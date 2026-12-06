@@ -1,0 +1,38 @@
+<Project>
+    <!-- Properties shared by all the projects of the solution -->
+
+    <PropertyGroup>
+        <!-- Report the code style rules of .editorconfig (e.g. IDE0011, IDE1006) as build warnings -->
+        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+        <!-- Language: latest C# version of the SDK pinned by global.json, nullable reference types, explicit usings
+             (on net48 the implicit usings include System.Net.Http, which is not referenced) -->
+        <LangVersion>latest</LangVersion>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>disable</ImplicitUsings>
+
+        <!-- Messages: neutral resources in English in the main assembly, Italian satellite assemblies only,
+             also for the dependencies -->
+        <NeutralLanguage>en</NeutralLanguage>
+        <SatelliteResourceLanguages>it</SatelliteResourceLanguages>
+
+        <!-- Only the projects that are published as packages enable packing -->
+        <IsPackable>false</IsPackable>
+
+        <!-- Vulnerability audit also for the transitive dependencies -->
+        <NuGetAuditMode>all</NuGetAuditMode>
+    </PropertyGroup>
+
+    <!-- Strong name key of the library and of its test project (OSKHtmlToPdf.snk in the repository, as recommended for public
+         libraries: the strong name gives the assembly identity, not security). The public key is the one of the key file,
+         needed by InternalsVisibleTo of a signed assembly. -->
+    <PropertyGroup>
+        <StrongNameKeyFile>$(MSBuildThisFileDirectory)OSKHtmlToPdf.snk</StrongNameKeyFile>
+        <StrongNamePublicKey>002400000480000094000000060200000024000052534131000400000100010055d17296ef630531f49a8fad8cef2cbd5284b3905358532c2aea7a0cc1900c140a5f664d1a8626df607f9690085c483d24660198b40b1fd8374bc5ab427a8e20b0f35ad55e6d5d1fc3cf378376a8bbb042f54c33acbb56f813d18c69efe94ac41e23730e94940ea4efa68a3d784c4e28424777a10f8f0955cbd04ea687abfacf</StrongNamePublicKey>
+    </PropertyGroup>
+
+    <!-- Normalize the file paths in stack traces: C:\...\ProjectName\Class.cs becomes ProjectName:\Class.cs -->
+    <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+        <PathMap>$(MSBuildProjectDirectory)=$(MSBuildProjectName):\</PathMap>
+    </PropertyGroup>
+</Project>

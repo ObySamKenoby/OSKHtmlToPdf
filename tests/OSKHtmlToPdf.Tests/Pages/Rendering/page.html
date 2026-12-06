@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Rendering</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { background: #3366cc; font: 20px/1 sans-serif; }
+        p { margin: 0 0 20px 0; }
+        .print-only { display: none; }
+        @media print {
+            .screen-only { display: none; }
+            .print-only { display: block; }
+        }
+    </style>
+</head>
+<body>
+    <p>ORIGINTOKEN</p>
+    <p class="screen-only">SCREENTOKEN</p>
+    <p class="print-only">PRINTTOKEN</p>
+</body>
+</html>

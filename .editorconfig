@@ -1,0 +1,126 @@
+# Editor and code style configuration
+# Generated from the standard template (genera-editorconfig-csharp skill), comments and rule names translated into English
+
+root = true
+
+#### All files ####
+
+[*]
+indent_style             = space
+indent_size              = 4
+charset                  = utf-8
+trim_trailing_whitespace = true
+insert_final_newline     = true
+end_of_line              = crlf
+
+# Markdown: trailing spaces may mean a line break
+[*.md]
+trim_trailing_whitespace = false
+
+# YAML: 2-space indentation by format convention
+[*.{yml,yaml}]
+indent_size = 2
+
+#### C# ####
+
+[*.cs]
+# Reference line length (130 characters, up to 150 tolerated; 200 in aligned blocks).
+# Informational only: Visual Studio does not enforce it, some editors and extensions use it.
+max_line_length = 130
+
+# Braces always present and on their own line
+csharp_prefer_braces                                  = true:warning
+csharp_new_line_before_open_brace                     = all
+csharp_new_line_before_else                           = true
+csharp_new_line_before_catch                          = true
+csharp_new_line_before_finally                        = true
+
+# Vertical alignment: the formatter must not remove the spaces that align the = signs
+# - declarations (const, var, fields): csharp_space_around_declaration_statements
+# - assignments (e.g. in constructors): csharp_space_around_binary_operators; side effect: the formatter no longer
+#   normalizes the spaces around binary operators (a+b stays as it is)
+# Not expressible: the alignment of the arguments of consecutive calls (after the comma) is always reduced to one space.
+csharp_space_around_declaration_statements            = ignore
+csharp_space_around_binary_operators                  = ignore
+
+# Indentation
+csharp_indent_case_contents                           = true
+csharp_indent_switch_labels                           = true
+csharp_indent_block_contents                          = true
+csharp_indent_braces                                  = false
+
+# Members are instantiated only in constructors: no suggestion towards primary constructors
+csharp_style_prefer_primary_constructors              = false:none
+
+#### Naming ####
+
+# Symbols
+dotnet_naming_symbols.constants.applicable_kinds                        = field, local
+dotnet_naming_symbols.constants.required_modifiers                      = const
+
+dotnet_naming_symbols.private_fields.applicable_kinds                   = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities         = private
+
+dotnet_naming_symbols.exposed_async_methods.applicable_kinds            = method
+dotnet_naming_symbols.exposed_async_methods.applicable_accessibilities  = public, protected, protected_internal
+dotnet_naming_symbols.exposed_async_methods.required_modifiers          = async
+
+dotnet_naming_symbols.types_and_members.applicable_kinds                = namespace, class, struct, interface, enum, delegate, method, property, event
+dotnet_naming_symbols.parameters_and_locals.applicable_kinds            = parameter, local, local_function
+
+# Styles
+dotnet_naming_style.upper_case.capitalization                           = all_upper
+
+dotnet_naming_style.underscore_camel.capitalization                     = camel_case
+dotnet_naming_style.underscore_camel.required_prefix                    = _
+
+dotnet_naming_style.pascal_async.capitalization                         = pascal_case
+dotnet_naming_style.pascal_async.required_suffix                        = Async
+
+dotnet_naming_style.pascal.capitalization                               = pascal_case
+dotnet_naming_style.camel.capitalization                                = camel_case
+
+# Rules, from the most specific to the most generic
+dotnet_naming_rule.constants_upper_case.symbols                         = constants
+dotnet_naming_rule.constants_upper_case.style                           = upper_case
+dotnet_naming_rule.constants_upper_case.severity                        = warning
+
+dotnet_naming_rule.private_fields_underscore.symbols                    = private_fields
+dotnet_naming_rule.private_fields_underscore.style                      = underscore_camel
+dotnet_naming_rule.private_fields_underscore.severity                   = warning
+
+dotnet_naming_rule.async_methods_suffix.symbols                         = exposed_async_methods
+dotnet_naming_rule.async_methods_suffix.style                           = pascal_async
+dotnet_naming_rule.async_methods_suffix.severity                        = warning
+
+dotnet_naming_rule.types_and_members_pascal.symbols                     = types_and_members
+dotnet_naming_rule.types_and_members_pascal.style                       = pascal
+dotnet_naming_rule.types_and_members_pascal.severity                    = warning
+
+dotnet_naming_rule.parameters_and_locals_camel.symbols                  = parameters_and_locals
+dotnet_naming_rule.parameters_and_locals_camel.style                    = camel
+dotnet_naming_rule.parameters_and_locals_camel.severity                 = warning
+
+#### Build severity ####
+
+# dotnet build ignores the ":warning" suffix of the options and the severity of the naming rules: without these lines
+# braces and naming are not reported at build time (even with EnforceCodeStyleInBuild).
+dotnet_diagnostic.IDE0011.severity                                      = warning
+dotnet_diagnostic.IDE1006.severity                                      = warning
+
+#### Tests ####
+
+# Test methods follow MethodUnderTest_Condition_ExpectedResult: asynchronous ones have no Async suffix.
+# The other naming rules stay active.
+[tests/**.cs]
+dotnet_naming_rule.async_methods_suffix.severity                        = none
+
+#### Project and configuration files ####
+
+# MSBuild project files and XML: 4-space indentation
+[*.{csproj,props,targets,xml,config}]
+indent_size = 4
+
+# .slnx solutions and JSON: 2-space indentation, like the standard formatting of Visual Studio and dotnet
+[*.{slnx,json}]
+indent_size = 2

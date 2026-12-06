@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>First object</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { font: 20px/1 sans-serif; }
+        section { break-after: page; }
+        section:last-child { break-after: auto; }
+        .spacer { height: 200px; }
+        p { margin: 0 0 20px 0; }
+    </style>
+</head>
+<body>
+    <section>
+        <p>FIRSTTOKEN</p>
+        <p><a href="second.html#heading">LINKTOHEADING</a></p>
+        <p><a href="second.html#named">LINKTONAMED</a></p>
+        <p><a href="second.html">LINKTOSTART</a></p>
+        <p><a href="second.html#row">LINKTOROW</a></p>
+        <p><a href="second.html#hidden">LINKTOHIDDEN</a></p>
+        <p><a href="second.html#missing">LINKTOMISSING</a></p>
+        <p><a href="first.html#own">LINKTOOWN</a></p>
+        <p><a href="https://example.com/">LINKTOEXTERNAL</a></p>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <p id="own">OWNTOKEN</p>
+    </section>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Second object</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { font: 20px/1 sans-serif; }
+        section { break-after: page; }
+        section:last-child { break-after: auto; }
+        .spacer { height: 200px; }
+        p, h2, table { margin: 0 0 20px 0; }
+        h2 { font-size: 20px; }
+        td { padding: 0; }
+        #hidden { display: none; }
+    </style>
+</head>
+<body>
+    <section>
+        <p>SECONDTOKEN</p>
+        <p id="hidden">HIDDENTOKEN</p>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <h2 id="heading">HEADINGTOKEN</h2>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <a name="named"></a>
+        <p>NAMEDTOKEN</p>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <table>
+            <tr id="row"><td>ROWTOKEN</td></tr>
+        </table>
+    </section>
+</body>
+</html>

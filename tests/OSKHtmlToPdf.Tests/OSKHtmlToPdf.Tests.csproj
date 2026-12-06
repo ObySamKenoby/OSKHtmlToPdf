@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFrameworks>net48;net10.0</TargetFrameworks>
+        <!-- Excludes the tests of the category Download (network) from the normal runs -->
+        <RunSettingsFilePath>$(MSBuildProjectDirectory)/test.runsettings</RunSettingsFilePath>
+
+        <!-- Signed with the key of the library, whose InternalsVisibleTo names this assembly with the public key -->
+        <SignAssembly>true</SignAssembly>
+        <AssemblyOriginatorKeyFile>$(StrongNameKeyFile)</AssemblyOriginatorKeyFile>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="MSTest" />
+        <PackageReference Include="PdfPig" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\src\OSKHtmlToPdf\OSKHtmlToPdf.csproj" />
+    </ItemGroup>
+
+    <!-- Test pages of the tests of integration, served by the local HTTP server and loaded as local files -->
+    <ItemGroup>
+        <None Update="Pages\**\*" CopyToOutputDirectory="PreserveNewest" />
+    </ItemGroup>
+
+    <!-- HttpClient and the multipart body of the POST requests: part of .NET Framework, referenced explicitly on net48 -->
+    <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+        <Reference Include="System.Net.Http" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+    </ItemGroup>
+
+</Project>

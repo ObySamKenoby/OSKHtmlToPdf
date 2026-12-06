@@ -1,0 +1,932 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ArgumentEncoding" xml:space="preserve">
+    <value>encoding</value>
+    <comment>Name of the argument of an option in the help, shown between angle brackets</comment>
+  </data>
+  <data name="ArgumentFactor" xml:space="preserve">
+    <value>factor</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentFolder" xml:space="preserve">
+    <value>folder</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentFormat" xml:space="preserve">
+    <value>format</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentHandling" xml:space="preserve">
+    <value>handling</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentHost" xml:space="preserve">
+    <value>host</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentLanguage" xml:space="preserve">
+    <value>language</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentLength" xml:space="preserve">
+    <value>length</value>
+    <comment>Name of the argument of an option in the help; explained in HelpUsage</comment>
+  </data>
+  <data name="ArgumentLocation" xml:space="preserve">
+    <value>path|url</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentLogLevel" xml:space="preserve">
+    <value>level</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentMilliseconds" xml:space="preserve">
+    <value>ms</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentName" xml:space="preserve">
+    <value>name</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentNumber" xml:space="preserve">
+    <value>number</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentOrientation" xml:space="preserve">
+    <value>orientation</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentPassword" xml:space="preserve">
+    <value>password</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentPath" xml:space="preserve">
+    <value>path</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentPixels" xml:space="preserve">
+    <value>pixels</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentPoints" xml:space="preserve">
+    <value>points</value>
+  </data>
+  <data name="ArgumentProxy" xml:space="preserve">
+    <value>proxy</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentScript" xml:space="preserve">
+    <value>script</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentSeconds" xml:space="preserve">
+    <value>seconds</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentSize" xml:space="preserve">
+    <value>size</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentText" xml:space="preserve">
+    <value>text</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentUnexpected" xml:space="preserve">
+    <value>Unexpected argument "{0}".</value>
+    <comment>{0} = argument</comment>
+  </data>
+  <data name="ArgumentUser" xml:space="preserve">
+    <value>user</value>
+    <comment>Name of the argument of an option in the help</comment>
+  </data>
+  <data name="ArgumentValue" xml:space="preserve">
+    <value>value</value>
+  </data>
+  <data name="BatchArgumentOnCommandLine" xml:space="preserve">
+    <value>With --read-args-from-stdin the inputs and the output are written in the lines of the standard input, not on the command line: {0}</value>
+    <comment>{0} = first positional argument of the command line</comment>
+  </data>
+  <data name="BatchBrowserRestarting" xml:space="preserve">
+    <value>The browser is no longer running: it is started again.</value>
+  </data>
+  <data name="BatchLinePrefix" xml:space="preserve">
+    <value>line {0}: {1}</value>
+    <comment>Message of a line of the batch mode; {0} = number of the line of the standard input, {1} = message with its level</comment>
+  </data>
+  <data name="BatchOptionNotInLine" xml:space="preserve">
+    <value>The option {0} applies to the whole batch: write it on the command line, not in a line of the standard input.</value>
+    <comment>{0} = option as written</comment>
+  </data>
+  <data name="BatchQuoteNotClosed" xml:space="preserve">
+    <value>The quotation mark {0} is not closed.</value>
+    <comment>{0} = quotation mark (" or ')</comment>
+  </data>
+  <data name="BatchStandardStreamInLine" xml:space="preserve">
+    <value>The standard input and output (-) cannot be used in a line of the standard input.</value>
+  </data>
+  <data name="BatchSummary" xml:space="preserve">
+    <value>Conversions: {0}, failed: {1}.</value>
+    <comment>End of the batch mode; {0} = lines converted, {1} = lines failed</comment>
+  </data>
+  <data name="BrowserSourceCache" xml:space="preserve">
+    <value>installed with install-browser</value>
+    <comment>Where the browser was found, in BrowserUsed</comment>
+  </data>
+  <data name="BrowserSourceEnvironmentVariable" xml:space="preserve">
+    <value>from the environment variable {0}</value>
+    <comment>Where the browser was found, in BrowserUsed; {0} = name of the variable</comment>
+  </data>
+  <data name="BrowserSourceExplicitPath" xml:space="preserve">
+    <value>from the --browser option</value>
+    <comment>Where the browser was found, in BrowserUsed</comment>
+  </data>
+  <data name="BrowserSourceInstalled" xml:space="preserve">
+    <value>installed on the system</value>
+    <comment>Where the browser was found, in BrowserUsed</comment>
+  </data>
+  <data name="BrowserUsed" xml:space="preserve">
+    <value>Browser: {0}, {1} ({2})</value>
+    <comment>{0} = product and version, {1} = path of the executable, {2} = where it was found (BrowserSource*)</comment>
+  </data>
+  <data name="BrowserVersionMismatch" xml:space="preserve">
+    <value>The browser {0} differs from the tested build {1}: the result may differ.</value>
+    <comment>{0} = product and version of the browser, {1} = pinned build</comment>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>The command was cancelled.</value>
+  </data>
+  <data name="CommandLineErrorWithHint" xml:space="preserve">
+    <value>{0} Run "oskhtmltopdf --help" to show the usage.</value>
+    <comment>{0} = error of the command line</comment>
+  </data>
+  <data name="CommandMissing" xml:space="preserve">
+    <value>No command given.</value>
+  </data>
+  <data name="CommandUnknown" xml:space="preserve">
+    <value>Unknown command "{0}".</value>
+    <comment>{0} = first argument</comment>
+  </data>
+  <data name="ConversionDone" xml:space="preserve">
+    <value>Done.</value>
+  </data>
+  <data name="CookieJarReadFailed" xml:space="preserve">
+    <value>The cookie file "{0}" could not be read: {1}</value>
+    <comment>{0} = path of the file, {1} = reason</comment>
+  </data>
+  <data name="CookieJarWriteFailed" xml:space="preserve">
+    <value>The cookies could not be written to "{0}": {1}</value>
+    <comment>{0} = path of the file, {1} = reason</comment>
+  </data>
+  <data name="DumpOutlineFailed" xml:space="preserve">
+    <value>The outline could not be written to "{0}": {1}</value>
+    <comment>{0} = path of the file, {1} = reason</comment>
+  </data>
+  <data name="EmbeddedResourceMissing" xml:space="preserve">
+    <value>The resource {0} is missing from the program.</value>
+    <comment>{0} = name of the embedded resource</comment>
+  </data>
+  <data name="EncodingNotForUrl" xml:space="preserve">
+    <value>The --encoding option applies only to local files and to the standard input, not to the URL "{0}".</value>
+    <comment>{0} = URL</comment>
+  </data>
+  <data name="HelpBatch" xml:space="preserve">
+    <value>Batch mode (--read-args-from-stdin):
+  Each line of the standard input is a conversion: its arguments are added after those of the
+  command line, whose options so apply to every line. For example
+    oskhtmltopdf pdf --read-args-from-stdin --page-size A4 &lt; commands.txt
+  with the line: --outline "C:\My pages\index.html" index.pdf
+  Spaces and tabs separate the arguments; double or single quotes enclose an argument with spaces;
+  the backslash is an ordinary character. Empty lines and lines starting with # are ignored.
+  The general options, --browser, --no-sandbox and --allow-local-network-access are accepted only
+  on the command line, and "-" is not accepted as input or output in a line.
+  A single browser converts the lines one after the other, and is started again if it stops. A
+  failed line does not stop the others: its messages start with the number of the line, a summary
+  follows the last line, and the exit code is the one of the first failed line. Ctrl+C stops the
+  batch with the exit code 130.</value>
+    <comment>End of the help of pdf and image; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpBrowser" xml:space="preserve">
+    <value>Browser:
+  The pdf and image commands use the first browser found in this order:
+    1. the executable of the --browser option;
+    2. the executable of the environment variable OSKHTMLTOPDF_BROWSER;
+    3. the build of chrome-headless-shell installed with install-browser;
+    4. Chrome, Edge or Chromium installed on the system.
+  The program is tested with the build installed by install-browser (shown by --version): another
+  browser or version can give a slightly different result. On Linux, running as root (e.g. in a
+  container) requires --no-sandbox.</value>
+    <comment>End of the general help; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpCommonOptions" xml:space="preserve">
+    <value>General options:</value>
+  </data>
+  <data name="HelpExitCodes" xml:space="preserve">
+    <value>Exit codes:
+  0    Success.
+  1    The conversion failed: page not loaded, timeout expired, output not written or other error.
+  2    The command line is not valid: unknown command or option, missing or invalid value.
+  3    No browser is available: not found, not started or not downloaded.
+  130  The command was cancelled with Ctrl+C.</value>
+    <comment>Section of the general help after the general options; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpGlobalOptions" xml:space="preserve">
+    <value>Document options (pdf):</value>
+  </data>
+  <data name="HelpHeadersFooters" xml:space="preserve">
+    <value>Headers and footers (page options; covers never have them):
+  A header or footer is made of texts (--header-left, --header-center, --header-right, and
+  --footer-* in the same way) or of an HTML document (--header-html, --footer-html), not both.
+  The margins are the minimum distance of the content from the edge of the page: they grow when
+  the header or the footer, with its spacing, does not fit in them.
+
+  Variables, written in square brackets in the texts, e.g. [page]/[topage], ignoring case, and as
+  class of the elements in the HTML documents, e.g. &lt;span class="page"&gt;&lt;/span&gt;, which receive the
+  value as text:
+    page                 Number of the page, counting every page and cover, plus --page-offset.
+    frompage, topage     Number of the first and of the last page of the document.
+    sitepage, sitepages  Number of the page in its object, and number of pages of the object.
+    title, doctitle      Title of the object, and title of the document.
+    webpage              URL or path of the input of the object; empty for the standard input.
+    date, time           Date and time of the conversion, in the short formats of the system.
+    isodate              Date of the conversion as yyyy-mm-dd.
+    section              Heading of the first level of the object shown on the page: the first that
+                         starts on the page, otherwise the last one before; the levels follow the
+                         nesting of the h1-h6 headings, not their tags. Empty before the first one.
+    subsection           In the same way, among the headings nested in the section shown.
+    subsubsection        In the same way, among the headings nested in the subsection shown.
+  The names given with --replace are used in the same way. In the texts, each section takes the
+  space of the longest heading of its level.
+
+  An HTML document is laid out as wide as the space between the left and right margins, and the
+  height of its body as loaded is the height of the header or footer on every page: an element of
+  a variable can hold a sample text as long as its values, and a longer content is cut, with a
+  warning. The body is then copied for each page: the scripts of the document run only once, when
+  it is loaded, the canvases keep their drawing, and the vh units should be avoided. The document
+  inherits JavaScript, JavaScript delay, load and resource error handling, background, media type,
+  zoom and network options of its object, except the POST fields; a file is read with the
+  --encoding of the object.</value>
+    <comment>End of the help, after the options; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpImage" xml:space="preserve">
+    <value>Images (image command):
+  The format is the one of --format, otherwise the one of the extension of the output (png, jpg,
+  jpeg or webp); the standard output receives a PNG image unless --format is given. The quality
+  applies to JPEG and WebP and is ignored for PNG.
+
+  Without --height the image is the whole page, while the window of the layout stays 768 pixels
+  high: the 100vh units and the fixed elements behave as on a screen. Chrome and Edge may leave
+  out the images with loading="lazy" outside the window.
+
+  With the smart width (default) the window grows until the page has no horizontal scroll, at
+  most 5 times; with --disable-smart-width the image is as wide as --width and the rest is cut.
+  --zoom works like the zoom of a browser: the image stays --width pixels wide and the page is laid
+  out on --width / zoom CSS pixels. Width, height and crop are pixels of the image, and the
+  captured area is at most 16384 pixels wide and high: a longer page can be cropped.
+
+  The backgrounds of the page are always captured (--background is only for pdf). --transparent
+  removes only the default white background of PNG and WebP images, not the backgrounds
+  declared by the page; it is not accepted with JPEG.</value>
+    <comment>Rules of the images, after headers and footers; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpImageOptions" xml:space="preserve">
+    <value>Image options (image):</value>
+  </data>
+  <data name="HelpImageSharedOptions" xml:space="preserve">
+    <value>Options of the pdf command also accepted, described by "oskhtmltopdf pdf --help":</value>
+    <comment>Before the list of the shared options; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpImageUsage" xml:space="preserve">
+    <value>Usage:
+  oskhtmltopdf image [options] &lt;input&gt; &lt;output&gt;
+
+Converts an HTML page to a PNG, JPEG or WebP image; the options are written before or after the
+input. The general options of "oskhtmltopdf --help" are accepted too.
+
+Arguments:
+  &lt;input&gt;   Path of an HTML file, URL starting with http://, https:// or file://,
+            or - for the standard input.
+  &lt;output&gt;  Path of the image file, or - for the standard output.
+  Numbers use the dot as decimal separator.</value>
+    <comment>Start of the help of the image command, before its options; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpInstallBrowser" xml:space="preserve">
+    <value>Usage:
+  oskhtmltopdf install-browser [general options]
+
+Downloads chrome-headless-shell {0}, the build with which the program is tested, into
+the cache of the user, unless it is already there, and writes the path of its executable on the
+standard output. The pdf and image commands find it without other options.
+
+Cache folder:
+  {1}
+
+The printed path can be given to --browser or to the environment variable OSKHTMLTOPDF_BROWSER,
+for example in scripts or for another user.</value>
+    <comment>Help of the install-browser command; {0} = pinned build, {1} = cache folder; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpNetwork" xml:space="preserve">
+    <value>Network:
+  Proxy, cookies, certificate errors and local network are options of the whole conversion. The
+  other network options belong to each object and are inherited by its header and footer
+  documents, except the POST fields, sent only by an object with an http or https input. The
+  headers of --custom-header without propagation are sent only with the first request of the page,
+  not after a redirect nor by its frames.
+
+  Local files: a local page reads the files of its folder and of its subfolders and those of
+  --allow; the other files are blocked with a warning, unless --enable-local-file-access is given.
+  The scripts of a local page cannot read local files with fetch or XMLHttpRequest.
+
+  Cookies: the cookies of --cookie are set for every http and https host of the documents. The
+  file of --cookie-jar has the Netscape format of curl and wget (cookies.txt): it is written only
+  after a successful conversion, with every cookie of the conversion, also those of the servers.
+
+  Proxy: without --proxy the browser uses the proxy of the system. It never uses a proxy for
+  localhost and the loopback addresses, unless --bypass-proxy-for &lt;-loopback&gt; is given. A SOCKS
+  proxy does not accept credentials; a user name or a password with "@" or ":" is written URL
+  encoded (%40, %3A).
+
+  Resources: an image, style sheet, script, font or frame not loaded gives a warning; with
+  --load-media-error-handling it skips the object or stops the conversion. The requests of the
+  scripts (fetch, XMLHttpRequest) are not checked.
+
+  The passwords written in the command line (--password, --proxy) can be seen by the other
+  processes of the computer.</value>
+    <comment>Section of the help after the outline, before headers and footers; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpOutline" xml:space="preserve">
+    <value>Outline and table of contents:
+  The h1-h6 headings of the pages, in the order of the document and without the hidden or empty
+  ones, form the outline: each heading is nested under the last previous heading of a higher
+  level, so the depth follows the nesting and not the tags. Covers and objects with
+  --exclude-from-outline add no headings. The outline gives the bookmarks of the PDF, the tables
+  of contents and the section variables of headers and footers.
+
+  The keyword toc adds a table of contents: an HTML page generated from the outline by an XSL
+  style sheet (XSLT 1.0), which lists the headings of every object with their page numbers, its
+  own title included. It accepts the page options, has headers and footers and counts in the page
+  numbers like a page; a file named toc is written ./toc or page toc. Each entry is a link to its
+  heading; with --enable-toc-back-links the headings of a page are links back to their entries in
+  the first table of contents.
+
+  The outline written by --dump-outline is the input of the style sheet:
+    &lt;outline xmlns="http://wkhtmltopdf.org/outline"&gt;
+      &lt;item title="Title of the page" page="3" link="https://..." backLink="..."&gt;
+        &lt;item title="Heading" page="3" link="https://..." backLink="..."/&gt;
+      &lt;/item&gt;
+    &lt;/outline&gt;
+  The items of the first level are the objects, with their headings nested inside. A custom style
+  sheet (--xsl-style-sheet) uses link as href of an entry and backLink as its id; it receives the
+  parameters title, links, dottedLines, textSizeShrink and levelIndentation (in points) and runs
+  without the function document() and without scripts. Its imports and the relative resources of
+  its HTML are found from its folder. --dump-default-toc-xsl writes the default style sheet, as a
+  starting point.</value>
+    <comment>Section of the help after the options, before headers and footers; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpPageOptions" xml:space="preserve">
+    <value>Page options (pdf; written before the input they apply to every object):</value>
+  </data>
+  <data name="HelpPdfUsage" xml:space="preserve">
+    <value>Usage:
+  oskhtmltopdf pdf [options] [page options] &lt;object&gt;... &lt;output&gt;
+  oskhtmltopdf pdf --dump-default-toc-xsl
+
+Converts the objects, in order, to a PDF document. The general options of "oskhtmltopdf --help"
+are accepted too.
+
+Objects (each with the page options written after it):
+  [page] &lt;input&gt; [page options]  Page converted from the input.
+  cover &lt;input&gt; [page options]   Cover: converted like a page, without headers, footers
+                                 or outline entries.
+  toc [page and toc options]     Table of contents generated from the outline of the document.
+
+Arguments:
+  &lt;input&gt;   Path of an HTML file, URL starting with http://, https:// or file://,
+            or - for the standard input (only once).
+  &lt;output&gt;  Path of the PDF file, or - for the standard output.
+  &lt;length&gt;  Number with an optional unit: mm (default), cm, in, pt or px; e.g. 10mm or 0.5in.
+  Numbers use the dot as decimal separator.</value>
+    <comment>Start of the help of the pdf command, before its options; lines up to 100 characters</comment>
+  </data>
+  <data name="HelpTableOfContentsOptions" xml:space="preserve">
+    <value>Table of contents options (pdf; written after the keyword toc):</value>
+  </data>
+  <data name="HelpUsage" xml:space="preserve">
+    <value>Converts HTML pages to PDF documents or images with headless Chromium.
+
+Usage:
+  oskhtmltopdf [general options] &lt;command&gt; [options] [arguments]
+  oskhtmltopdf &lt;command&gt; --help
+  oskhtmltopdf --help | --version | --license
+
+Commands:
+  pdf              Converts HTML pages, in order, to a PDF document.
+  image            Converts an HTML page to a PNG, JPEG or WebP image.
+  install-browser  Downloads the tested build of chrome-headless-shell into the cache of the user
+                   and writes the path of its executable.
+
+Run "oskhtmltopdf &lt;command&gt; --help" for the syntax and the options of a command. The general
+options are accepted before or after the command. Documentation:
+https://github.com/ObySamKenoby/OSKHtmlToPdf</value>
+    <comment>Start of the general help, before the general options; lines up to 100 characters</comment>
+  </data>
+  <data name="ImageFormatUnknown" xml:space="preserve">
+    <value>Cannot deduce the image format from the output "{0}": use the extension png, jpg, jpeg or webp, or give --format.</value>
+    <comment>{0} = output as written</comment>
+  </data>
+  <data name="ImageInputOutputMissing" xml:space="preserve">
+    <value>The image command requires an input and an output.</value>
+  </data>
+  <data name="InstallAlreadyInstalled" xml:space="preserve">
+    <value>chrome-headless-shell {0} is already installed: {1}</value>
+    <comment>{0} = pinned build, {1} = path of the executable</comment>
+  </data>
+  <data name="InstallCompleted" xml:space="preserve">
+    <value>chrome-headless-shell {0} installed.</value>
+    <comment>{0} = pinned build</comment>
+  </data>
+  <data name="InstallDownloading" xml:space="preserve">
+    <value>Downloading chrome-headless-shell {0} into {1}...</value>
+    <comment>{0} = pinned build, {1} = cache folder</comment>
+  </data>
+  <data name="KeywordInputMissing" xml:space="preserve">
+    <value>The keyword "{0}" must be followed by an input.</value>
+    <comment>{0} = keyword (page or cover)</comment>
+  </data>
+  <data name="MessageDebug" xml:space="preserve">
+    <value>Debug: {0}</value>
+    <comment>Line of a debug message; {0} = message</comment>
+  </data>
+  <data name="MessageError" xml:space="preserve">
+    <value>Error: {0}</value>
+    <comment>Line of an error message; {0} = message</comment>
+  </data>
+  <data name="MessageWarning" xml:space="preserve">
+    <value>Warning: {0}</value>
+    <comment>Line of a warning message; {0} = message</comment>
+  </data>
+  <data name="OptionAllow" xml:space="preserve">
+    <value>File or folder, with its subfolders, that a local page can read; can be repeated.</value>
+  </data>
+  <data name="OptionAllowLocalNetworkAccess" xml:space="preserve">
+    <value>Lets the pages with a public origin load resources of the local network and of this computer.</value>
+  </data>
+  <data name="OptionBackground" xml:space="preserve">
+    <value>Print the backgrounds (default).</value>
+  </data>
+  <data name="OptionBrowser" xml:space="preserve">
+    <value>Executable of the browser to use, instead of searching for it.</value>
+  </data>
+  <data name="OptionBypassProxyFor" xml:space="preserve">
+    <value>Host reached without the proxy (e.g. *.example.com, &lt;local&gt;, &lt;-loopback&gt;); can be repeated; requires --proxy.</value>
+  </data>
+  <data name="OptionCollate" xml:space="preserve">
+    <value>With more copies, repeat the whole document for each copy (default).</value>
+  </data>
+  <data name="OptionCookie" xml:space="preserve">
+    <value>Cookie sent to the http and https hosts of the documents, value already URL encoded; can be repeated.</value>
+  </data>
+  <data name="OptionCookieJar" xml:space="preserve">
+    <value>Cookie file in the Netscape format: read before the conversion, if it exists, and replaced with the cookies of the conversion after it.</value>
+  </data>
+  <data name="OptionCopies" xml:space="preserve">
+    <value>Number of copies of the document (default 1).</value>
+  </data>
+  <data name="OptionCropHeight" xml:space="preserve">
+    <value>Height of the crop area (default: to the end of the image).</value>
+  </data>
+  <data name="OptionCropWidth" xml:space="preserve">
+    <value>Width of the crop area (default: to the end of the image).</value>
+  </data>
+  <data name="OptionCropX" xml:space="preserve">
+    <value>Left edge of the crop area (default 0).</value>
+  </data>
+  <data name="OptionCropY" xml:space="preserve">
+    <value>Top edge of the crop area (default 0).</value>
+  </data>
+  <data name="OptionCustomHeader" xml:space="preserve">
+    <value>HTTP header sent with the request of the page; can be repeated.</value>
+  </data>
+  <data name="OptionCustomHeaderPropagation" xml:space="preserve">
+    <value>Sends the headers of --custom-header also with the requests of the resources.</value>
+  </data>
+  <data name="OptionDebugJavaScript" xml:space="preserve">
+    <value>Show the messages of the JavaScript console and the errors of the page as warnings.</value>
+  </data>
+  <data name="OptionDefaultHeader" xml:space="preserve">
+    <value>Header with the input on the left, [page]/[topage] on the right and the line.</value>
+  </data>
+  <data name="OptionDisableDottedLines" xml:space="preserve">
+    <value>No dotted lines between the entries and their page numbers.</value>
+  </data>
+  <data name="OptionDisableExternalLinks" xml:space="preserve">
+    <value>Remove the links to web pages and files that are not objects of the document.</value>
+  </data>
+  <data name="OptionDisableInternalLinks" xml:space="preserve">
+    <value>Remove the links to the elements of the page and to the other objects of the document.</value>
+  </data>
+  <data name="OptionDisableJavaScript" xml:space="preserve">
+    <value>Do not run the JavaScript of the page.</value>
+  </data>
+  <data name="OptionDisableLocalFileAccess" xml:space="preserve">
+    <value>Lets a local page read only the files of its folder and of --allow (default).</value>
+  </data>
+  <data name="OptionDisableSmartWidth" xml:space="preserve">
+    <value>Keep the window exactly --width wide, cutting the wider content.</value>
+  </data>
+  <data name="OptionDisableTocBackLinks" xml:space="preserve">
+    <value>No links from the headings back to the table of contents (default).</value>
+  </data>
+  <data name="OptionDisableTocLinks" xml:space="preserve">
+    <value>The entries of the table of contents are not links to the headings.</value>
+  </data>
+  <data name="OptionDumpDefaultTocXsl" xml:space="preserve">
+    <value>Write the default XSL style sheet of the table of contents to the standard output and exit.</value>
+  </data>
+  <data name="OptionDumpOutline" xml:space="preserve">
+    <value>Write the outline of the document as XML to the file, after a successful conversion.</value>
+  </data>
+  <data name="OptionEnableExternalLinks" xml:space="preserve">
+    <value>Keep the links to web pages and files that are not objects of the document (default).</value>
+  </data>
+  <data name="OptionEnableInternalLinks" xml:space="preserve">
+    <value>Keep the links to the elements of the page and to the other objects of the document, as links inside the PDF (default).</value>
+  </data>
+  <data name="OptionEnableJavaScript" xml:space="preserve">
+    <value>Run the JavaScript of the page (default).</value>
+  </data>
+  <data name="OptionEnableLocalFileAccess" xml:space="preserve">
+    <value>Lets a local page read every local file.</value>
+  </data>
+  <data name="OptionEnableSmartWidth" xml:space="preserve">
+    <value>Widen the window to the content of the page (default).</value>
+  </data>
+  <data name="OptionEnableTocBackLinks" xml:space="preserve">
+    <value>Make each heading of the page a link back to its entry in the first table of contents.</value>
+  </data>
+  <data name="OptionEncoding" xml:space="preserve">
+    <value>Encoding of the local file or of the standard input, e.g. utf-8 or windows-1252 (default: from the document, UTF-8 for the standard input).</value>
+  </data>
+  <data name="OptionExcludeFromOutline" xml:space="preserve">
+    <value>Leave the headings of the page out of the outline; for a table of contents, its own entry.</value>
+  </data>
+  <data name="OptionFooterCenter" xml:space="preserve">
+    <value>Text of the footer in the center.</value>
+  </data>
+  <data name="OptionFooterFontName" xml:space="preserve">
+    <value>Font of the texts of the footer (default Arial).</value>
+  </data>
+  <data name="OptionFooterFontSize" xml:space="preserve">
+    <value>Font size of the texts of the footer in points (default 12).</value>
+  </data>
+  <data name="OptionFooterHtml" xml:space="preserve">
+    <value>HTML document of the footer, from a file or a URL, instead of the texts.</value>
+  </data>
+  <data name="OptionFooterLeft" xml:space="preserve">
+    <value>Text of the footer on the left, with the variables in square brackets (e.g. [page]).</value>
+  </data>
+  <data name="OptionFooterLine" xml:space="preserve">
+    <value>Draw a line between the content and the footer.</value>
+  </data>
+  <data name="OptionFooterRight" xml:space="preserve">
+    <value>Text of the footer on the right.</value>
+  </data>
+  <data name="OptionFooterSpacing" xml:space="preserve">
+    <value>Distance between the content and the footer (default 0).</value>
+  </data>
+  <data name="OptionFormat" xml:space="preserve">
+    <value>Image format: png, jpg, jpeg or webp (default: from the extension of the output, png for the standard output).</value>
+  </data>
+  <data name="OptionGrayscale" xml:space="preserve">
+    <value>Show the pages in shades of gray; text stays selectable and the colors remain in the file.</value>
+  </data>
+  <data name="OptionHeaderCenter" xml:space="preserve">
+    <value>Text of the header in the center.</value>
+  </data>
+  <data name="OptionHeaderFontName" xml:space="preserve">
+    <value>Font of the texts of the header (default Arial).</value>
+  </data>
+  <data name="OptionHeaderFontSize" xml:space="preserve">
+    <value>Font size of the texts of the header in points (default 12).</value>
+  </data>
+  <data name="OptionHeaderHtml" xml:space="preserve">
+    <value>HTML document of the header, from a file or a URL, instead of the texts.</value>
+  </data>
+  <data name="OptionHeaderLeft" xml:space="preserve">
+    <value>Text of the header on the left, with the variables in square brackets (e.g. [page]).</value>
+  </data>
+  <data name="OptionHeaderLine" xml:space="preserve">
+    <value>Draw a line between the header and the content.</value>
+  </data>
+  <data name="OptionHeaderRight" xml:space="preserve">
+    <value>Text of the header on the right.</value>
+  </data>
+  <data name="OptionHeaderSpacing" xml:space="preserve">
+    <value>Distance between the header and the content (default 0).</value>
+  </data>
+  <data name="OptionHeight" xml:space="preserve">
+    <value>Height of the window and of the image (default: the whole page).</value>
+  </data>
+  <data name="OptionHelp" xml:space="preserve">
+    <value>Show the help; written after a command, the help of the command.</value>
+  </data>
+  <data name="OptionIgnoreCertificateErrors" xml:space="preserve">
+    <value>Accepts documents and resources served with a certificate that is not valid.</value>
+  </data>
+  <data name="OptionImages" xml:space="preserve">
+    <value>Loads the images (default).</value>
+  </data>
+  <data name="OptionIncludeInOutline" xml:space="preserve">
+    <value>Add the headings of the page to the outline (default).</value>
+  </data>
+  <data name="OptionJavaScriptDelay" xml:space="preserve">
+    <value>Wait after the page is loaded, in milliseconds (default 200).</value>
+  </data>
+  <data name="OptionLanguage" xml:space="preserve">
+    <value>Language of the messages: en or it (default: language of the system, otherwise English).</value>
+  </data>
+  <data name="OptionLicense" xml:space="preserve">
+    <value>Show the license of the program and the notices of the third party components.</value>
+  </data>
+  <data name="OptionLoadConcurrency" xml:space="preserve">
+    <value>Maximum number of pages, and then of header and footer documents, loaded at the same time; 1 loads them one at a time, for pages that depend on cookies set by the pages before them (default 4).</value>
+  </data>
+  <data name="OptionLoadErrorHandling" xml:space="preserve">
+    <value>When the page cannot be loaded: abort, skip or ignore (default abort).</value>
+  </data>
+  <data name="OptionLoadMediaErrorHandling" xml:space="preserve">
+    <value>When a resource (image, style sheet, script, font, frame) cannot be loaded: abort, skip or ignore with a warning (default ignore).</value>
+  </data>
+  <data name="OptionLogLevel" xml:space="preserve">
+    <value>Messages to show: none, error, warn, info or debug (default info).</value>
+  </data>
+  <data name="OptionLogPath" xml:space="preserve">
+    <value>Also write the messages to a daily log file in the folder.</value>
+  </data>
+  <data name="OptionMarginBottom" xml:space="preserve">
+    <value>Bottom margin (default 10mm).</value>
+  </data>
+  <data name="OptionMarginLeft" xml:space="preserve">
+    <value>Left margin (default 10mm).</value>
+  </data>
+  <data name="OptionMarginRight" xml:space="preserve">
+    <value>Right margin (default 10mm).</value>
+  </data>
+  <data name="OptionMarginTop" xml:space="preserve">
+    <value>Top margin (default 10mm).</value>
+  </data>
+  <data name="OptionNoBackground" xml:space="preserve">
+    <value>Do not print the backgrounds.</value>
+  </data>
+  <data name="OptionNoCollate" xml:space="preserve">
+    <value>With more copies, repeat each page for each copy before the next page.</value>
+  </data>
+  <data name="OptionNoCustomHeaderPropagation" xml:space="preserve">
+    <value>Sends the headers of --custom-header only with the request of the page (default).</value>
+  </data>
+  <data name="OptionNoDebugJavaScript" xml:space="preserve">
+    <value>Do not show the messages of the JavaScript console (default).</value>
+  </data>
+  <data name="OptionNoFooterLine" xml:space="preserve">
+    <value>Draw no line above the footer (default).</value>
+  </data>
+  <data name="OptionNoHeaderLine" xml:space="preserve">
+    <value>Draw no line under the header (default).</value>
+  </data>
+  <data name="OptionNoImages" xml:space="preserve">
+    <value>Does not load the images.</value>
+  </data>
+  <data name="OptionNoOutline" xml:space="preserve">
+    <value>Add no bookmarks; tables of contents and section variables are not affected.</value>
+  </data>
+  <data name="OptionNoPdfCompression" xml:space="preserve">
+    <value>Do not compress the uncompressed streams of the PDF.</value>
+  </data>
+  <data name="OptionNoPrintMediaType" xml:space="preserve">
+    <value>Use the screen styles of the page (default).</value>
+  </data>
+  <data name="OptionNoSandbox" xml:space="preserve">
+    <value>Start the browser without sandbox, needed when running as root on Linux.</value>
+  </data>
+  <data name="OptionNotForCommand" xml:space="preserve">
+    <value>The option "{0}" is not valid for the {1} command.</value>
+    <comment>{0} = option as written, {1} = command</comment>
+  </data>
+  <data name="OptionNoTransparent" xml:space="preserve">
+    <value>White default background (default).</value>
+  </data>
+  <data name="OptionOrientation" xml:space="preserve">
+    <value>Portrait or Landscape (default Portrait).</value>
+  </data>
+  <data name="OptionOutline" xml:space="preserve">
+    <value>Add the bookmarks of the headings to the PDF (default).</value>
+  </data>
+  <data name="OptionOutlineDepth" xml:space="preserve">
+    <value>Levels of headings in the bookmarks, 0 for none (default 4).</value>
+  </data>
+  <data name="OptionPageHeight" xml:space="preserve">
+    <value>Height of a custom page size, together with --page-width.</value>
+  </data>
+  <data name="OptionPageOffset" xml:space="preserve">
+    <value>Number added to the page numbers of headers and footers, also negative (default 0).</value>
+  </data>
+  <data name="OptionPageSize" xml:space="preserve">
+    <value>Page size, e.g. A4, A3, A5, Letter or Legal (default A4).</value>
+  </data>
+  <data name="OptionPageWidth" xml:space="preserve">
+    <value>Width of a custom page size, together with --page-height.</value>
+  </data>
+  <data name="OptionPassword" xml:space="preserve">
+    <value>Password of the HTTP authentication.</value>
+  </data>
+  <data name="OptionPost" xml:space="preserve">
+    <value>Field of the POST request of the page, only for an http or https input; can be repeated.</value>
+  </data>
+  <data name="OptionPostFile" xml:space="preserve">
+    <value>File sent as a field of the POST request of the page (multipart/form-data); can be repeated.</value>
+  </data>
+  <data name="OptionPrintMediaType" xml:space="preserve">
+    <value>Use the print styles of the page (CSS media type print).</value>
+  </data>
+  <data name="OptionProxy" xml:space="preserve">
+    <value>Proxy of the conversion: [scheme://][user[:password]@]host[:port], scheme http (default), https, socks4 or socks5; none for a direct connection (default: the proxy of the system).</value>
+  </data>
+  <data name="OptionQuality" xml:space="preserve">
+    <value>Quality of JPEG and WebP images, from 0 to 100 (default 94).</value>
+  </data>
+  <data name="OptionQuiet" xml:space="preserve">
+    <value>Show no messages, as --log-level none.</value>
+  </data>
+  <data name="OptionReadArgumentsFromStandardInput" xml:space="preserve">
+    <value>Read a conversion from each line of the standard input, with the options of the command line applied to every line (batch mode).</value>
+  </data>
+  <data name="OptionReplace" xml:space="preserve">
+    <value>Value of the variable [name] in headers and footers; can be repeated.</value>
+  </data>
+  <data name="OptionRequiresCommand" xml:space="preserve">
+    <value>The option "{0}" is accepted only by the commands: {1}.</value>
+    <comment>{0} = option as written, {1} = commands separated by commas</comment>
+  </data>
+  <data name="OptionRunScript" xml:space="preserve">
+    <value>Run the JavaScript code after the page is loaded; can be repeated.</value>
+  </data>
+  <data name="OptionTimeout" xml:space="preserve">
+    <value>Maximum duration of the conversion in seconds, 0 for no limit (default 60).</value>
+  </data>
+  <data name="OptionTitle" xml:space="preserve">
+    <value>Title of the PDF document (default: the title of the first page).</value>
+  </data>
+  <data name="OptionTocHeaderText" xml:space="preserve">
+    <value>Title of the table of contents (default "Table of Contents", in the language of the messages).</value>
+  </data>
+  <data name="OptionTocLevelIndentation" xml:space="preserve">
+    <value>Indentation of each level of the table of contents (default 4mm).</value>
+  </data>
+  <data name="OptionTocTextSizeShrink" xml:space="preserve">
+    <value>Factor of the text size at each level of the table of contents (default 0.8).</value>
+  </data>
+  <data name="OptionTransparent" xml:space="preserve">
+    <value>Transparent default background, for PNG and WebP images.</value>
+  </data>
+  <data name="OptionUnknown" xml:space="preserve">
+    <value>Unknown option "{0}".</value>
+    <comment>{0} = option as written</comment>
+  </data>
+  <data name="OptionUserName" xml:space="preserve">
+    <value>User name of the HTTP authentication, given only to the server of the page.</value>
+  </data>
+  <data name="OptionUserStyleSheet" xml:space="preserve">
+    <value>Style sheet added to the page, from a file or an http or https URL.</value>
+  </data>
+  <data name="OptionValueInvalid" xml:space="preserve">
+    <value>Invalid value "{1}" for the option {0}: {2}</value>
+    <comment>{0} = option, {1} = value, {2} = reason</comment>
+  </data>
+  <data name="OptionValueMissing" xml:space="preserve">
+    <value>The option "{0}" requires a value.</value>
+    <comment>{0} = option as written</comment>
+  </data>
+  <data name="OptionValuesMissing" xml:space="preserve">
+    <value>The option "{0}" requires {1} values.</value>
+    <comment>{0} = option as written, {1} = number of values</comment>
+  </data>
+  <data name="OptionVersion" xml:space="preserve">
+    <value>Show the version of the program and of the tested browser build.</value>
+  </data>
+  <data name="OptionViewportSize" xml:space="preserve">
+    <value>Size of the browser window for the screen layout, as WIDTHxHEIGHT in pixels (default 800x600).</value>
+  </data>
+  <data name="OptionWidth" xml:space="preserve">
+    <value>Width of the window and of the image (default 1024).</value>
+  </data>
+  <data name="OptionWindowStatus" xml:space="preserve">
+    <value>Wait until window.status of the page equals the text.</value>
+  </data>
+  <data name="OptionXslStyleSheet" xml:space="preserve">
+    <value>XSL style sheet (XSLT 1.0) that generates the table of contents, instead of the default one.</value>
+  </data>
+  <data name="OptionZoom" xml:space="preserve">
+    <value>Zoom factor, from 0.1 to 2 (default 1).</value>
+  </data>
+  <data name="OutputMissingAfterKeyword" xml:space="preserve">
+    <value>The output is missing: "{0}" follows the keyword {1}, so it is an input.</value>
+    <comment>{0} = argument, {1} = keyword (page or cover)</comment>
+  </data>
+  <data name="OutputMissingAfterToc" xml:space="preserve">
+    <value>The output is missing: the last argument is the keyword toc, which adds a table of contents.</value>
+  </data>
+  <data name="PageOptionsAfterOutput" xml:space="preserve">
+    <value>Page options cannot follow the output "{0}".</value>
+    <comment>{0} = output</comment>
+  </data>
+  <data name="PdfInputOutputMissing" xml:space="preserve">
+    <value>The pdf command requires an input and an output.</value>
+  </data>
+  <data name="PhaseCapturingImage" xml:space="preserve">
+    <value>Capturing the image</value>
+  </data>
+  <data name="PhaseComposingDocument" xml:space="preserve">
+    <value>Composing the document</value>
+  </data>
+  <data name="PhaseLoadingHeadersAndFooters" xml:space="preserve">
+    <value>Loading headers and footers</value>
+  </data>
+  <data name="PhaseLoadingPages" xml:space="preserve">
+    <value>Loading pages</value>
+  </data>
+  <data name="PhasePrintingHeadersAndFooters" xml:space="preserve">
+    <value>Printing headers and footers</value>
+  </data>
+  <data name="PhasePrintingPages" xml:space="preserve">
+    <value>Printing pages</value>
+  </data>
+  <data name="PhasePrintingTableOfContents" xml:space="preserve">
+    <value>Printing table of contents</value>
+  </data>
+  <data name="PhaseProgress" xml:space="preserve">
+    <value>{0}: {1} of {2}</value>
+    <comment>{0} = phase, {1} = completed objects, {2} = total objects</comment>
+  </data>
+  <data name="PhaseResolvingLinks" xml:space="preserve">
+    <value>Resolving links</value>
+  </data>
+  <data name="ProxyBypassWithoutProxy" xml:space="preserve">
+    <value>The --bypass-proxy-for option requires --proxy: the proxy of the system has its own exceptions.</value>
+  </data>
+  <data name="QualityIgnored" xml:space="preserve">
+    <value>The option --quality is ignored for the {0} format.</value>
+    <comment>{0} = image format</comment>
+  </data>
+  <data name="StandardInputRepeated" xml:space="preserve">
+    <value>The standard input (-) can be used as input only once.</value>
+  </data>
+  <data name="TocOptionOutsideToc" xml:space="preserve">
+    <value>The option {0} applies only to a table of contents: write it after the keyword toc.</value>
+    <comment>{0} = option</comment>
+  </data>
+  <data name="UnexpectedError" xml:space="preserve">
+    <value>Unexpected error: {0}</value>
+    <comment>{0} = message of the error</comment>
+  </data>
+  <data name="ValueNotChoice" xml:space="preserve">
+    <value>"{0}" is not one of: {1}.</value>
+    <comment>{0} = value, {1} = accepted values separated by commas</comment>
+  </data>
+  <data name="ValueNotEncoding" xml:space="preserve">
+    <value>"{0}" is not a supported encoding.</value>
+    <comment>{0} = value</comment>
+  </data>
+  <data name="ValueNotInteger" xml:space="preserve">
+    <value>"{0}" is not an integer number.</value>
+    <comment>{0} = value</comment>
+  </data>
+  <data name="ValueNotNumber" xml:space="preserve">
+    <value>"{0}" is not a number.</value>
+    <comment>{0} = value</comment>
+  </data>
+  <data name="ValueNotProxy" xml:space="preserve">
+    <value>"{0}" is not a proxy: expected [scheme://][user[:password]@]host[:port] or {1}.</value>
+    <comment>{0} = value, {1} = value of the direct connection</comment>
+  </data>
+  <data name="ValueStandardInputNotAccepted" xml:space="preserve">
+    <value>The standard input (-) is accepted only as the input of an object.</value>
+  </data>
+  <data name="ValueStandardOutputNotAccepted" xml:space="preserve">
+    <value>The standard output (-) is accepted only as the output of the conversion.</value>
+  </data>
+  <data name="VersionText" xml:space="preserve">
+    <value>oskhtmltopdf {0} (tested with chrome-headless-shell {1})</value>
+    <comment>{0} = version of the program, {1} = pinned build</comment>
+  </data>
+</root>

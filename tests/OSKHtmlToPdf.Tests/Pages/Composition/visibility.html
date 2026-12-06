@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Visibility</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { font: 20px/1 sans-serif; }
+    </style>
+</head>
+<body>
+    <p id="state"></p>
+    <script>
+        // Writes the visibility of the page, also when it changes after the loading (e.g. when another tab is opened)
+        function writeState() {
+            document.getElementById('state').textContent = 'VISIBILITY' + document.visibilityState.toUpperCase();
+        }
+        document.addEventListener('visibilitychange', writeState);
+        writeState();
+    </script>
+</body>
+</html>

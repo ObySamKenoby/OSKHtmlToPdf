@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Run settings of the tests: the tests of the category Download use the network and are excluded from the normal runs.
+     A filter on the command line is combined with this one, so they run with:
+     dotnet test tests/OSKHtmlToPdf.Tests -f net10.0, with the filter TestCategory=Download and -p:RunSettingsFilePath= -->
+<RunSettings>
+  <RunConfiguration>
+    <TestCaseFilter>TestCategory!=Download</TestCaseFilter>
+  </RunConfiguration>
+</RunSettings>

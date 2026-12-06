@@ -1,0 +1,2 @@
+/* Style sheet of toc-custom.xsl, loaded relative to the folder of the style sheet: it writes a token after the paragraph */
+.resource::after { content: " CssLoaded"; }

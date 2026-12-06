@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/docs/">
+    <Project Path="docs/Docs.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/OSKHtmlToPdf.Cli/OSKHtmlToPdf.Cli.csproj" />
+    <Project Path="src/OSKHtmlToPdf/OSKHtmlToPdf.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OSKHtmlToPdf.Cli.Tests/OSKHtmlToPdf.Cli.Tests.csproj" />
+    <Project Path="tests/OSKHtmlToPdf.Tests/OSKHtmlToPdf.Tests.csproj" />
+  </Folder>
+</Solution>

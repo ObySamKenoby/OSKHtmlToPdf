@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BrowserDownloadFailed" xml:space="preserve">
+    <value>Unable to download chrome-headless-shell {0} into "{1}": {2}</value>
+    <comment>ConversionError.BrowserDownloadFailed; {0} = build, {1} = cache folder, {2} = error</comment>
+  </data>
+  <data name="BrowserExplicitPathNotFound" xml:space="preserve">
+    <value>The browser "{0}" does not exist.</value>
+    <comment>ConversionError.BrowserNotFound; {0} = path given in the options</comment>
+  </data>
+  <data name="BrowserLaunchFailed" xml:space="preserve">
+    <value>Unable to start the browser "{0}": {1}</value>
+    <comment>ConversionError.BrowserLaunchFailed; {0} = path of the browser, {1} = error reported by the browser</comment>
+  </data>
+  <data name="BrowserLaunchFailedLinuxHint" xml:space="preserve">
+    <value>On Linux check that the system libraries required by the browser are installed. When running as root, disable the sandbox (--no-sandbox in the command line, BrowserOptions.Sandbox in the library).</value>
+    <comment>Added to BrowserLaunchFailed on Linux</comment>
+  </data>
+  <data name="BrowserNotFound" xml:space="preserve">
+    <value>No browser found. Install chrome-headless-shell {0} with the install-browser command (BrowserInstaller.Install in the library), set the path of a browser in the options or in the environment variable {1}, or install Chrome, Edge or Chromium.</value>
+    <comment>ConversionError.BrowserNotFound; {0} = pinned build, {1} = name of the environment variable</comment>
+  </data>
+  <data name="BrowserVariablePathNotFound" xml:space="preserve">
+    <value>The browser "{0}" set in the environment variable {1} does not exist.</value>
+    <comment>ConversionError.BrowserNotFound; {0} = path, {1} = name of the environment variable</comment>
+  </data>
+  <data name="CaptureAreaEmpty" xml:space="preserve">
+    <value>The crop area is outside the page of {0} × {1} pixels: the image would be empty.</value>
+    <comment>ConversionError.CaptureFailed; {0} = width of the page, {1} = height of the page, in pixels of the image</comment>
+  </data>
+  <data name="CaptureAreaTooLarge" xml:space="preserve">
+    <value>The image of {0} × {1} pixels exceeds the maximum size of {2} pixels per side.</value>
+    <comment>ConversionError.CaptureFailed; {0} = width, {1} = height of the captured area, {2} = maximum size</comment>
+  </data>
+  <data name="CaptureFailed" xml:space="preserve">
+    <value>Unable to capture the image of {0}: {1}</value>
+    <comment>ConversionError.CaptureFailed; {0} = origin, {1} = error of the browser</comment>
+  </data>
+  <data name="CompositionFailed" xml:space="preserve">
+    <value>Unable to compose the PDF document: {0}</value>
+    <comment>ConversionError.CompositionFailed; {0} = error</comment>
+  </data>
+  <data name="CookieFileCookieInvalid" xml:space="preserve">
+    <value>The cookie "{0}" cannot be written to a cookie file: it has no domain, or a field contains tabs or line breaks.</value>
+    <comment>{0} = name of the cookie</comment>
+  </data>
+  <data name="CookieFileLineInvalid" xml:space="preserve">
+    <value>Line {0} of the cookie file {1} is not valid: a cookie needs seven fields separated by tabs (domain, TRUE or FALSE, path, TRUE or FALSE, expiry, name, value).</value>
+    <comment>{0} = number of the line, {1} = path of the file</comment>
+  </data>
+  <data name="CookieNotCollected" xml:space="preserve">
+    <value>The cookie "{0}" of {1} is left out of the collected cookies: its name or its expiry cannot be represented.</value>
+    <comment>Warning at the end of the loading; {0} = name of the cookie, {1} = domain of the cookie</comment>
+  </data>
+  <data name="CookiesNotCollected" xml:space="preserve">
+    <value>The cookies of the browser could not be read: {0}</value>
+    <comment>Warning at the end of the loading, the event of the cookies is not raised; {0} = description of the error</comment>
+  </data>
+  <data name="CookiesNotSet" xml:space="preserve">
+    <value>The cookies could not be set in the browser: {0}</value>
+    <comment>Error before the loading; {0} = description of the error</comment>
+  </data>
+  <data name="ErrorBrowserDisconnected" xml:space="preserve">
+    <value>The browser stopped during the conversion.</value>
+    <comment>ConversionError.BrowserDisconnected</comment>
+  </data>
+  <data name="ErrorNoImageToCapture" xml:space="preserve">
+    <value>There is no image to capture: the page was skipped because of a load error.</value>
+    <comment>ConversionError.NoPageToPrint of the conversion to image</comment>
+  </data>
+  <data name="ErrorNoPageToPrint" xml:space="preserve">
+    <value>There is no page to print: every object was skipped because of a load error.</value>
+    <comment>ConversionError.NoPageToPrint</comment>
+  </data>
+  <data name="ErrorTimeout" xml:space="preserve">
+    <value>The conversion did not complete within the timeout of {0} seconds.</value>
+    <comment>ConversionError.Timeout; {0} = timeout in seconds</comment>
+  </data>
+  <data name="FileAccessBlocked" xml:space="preserve">
+    <value>{0} cannot read the local file {1}, which is outside the folder of the document and the allowed paths: the file is not loaded.</value>
+    <comment>Warning; {0} = origin of the document, {1} = full path of the file</comment>
+  </data>
+  <data name="FooterClipped" xml:space="preserve">
+    <value>The footer of {0} is higher than its strip on pages {1} of the object and is clipped: the height of the strip is measured on the document as it is loaded, which can hold sample text as long as the values.</value>
+    <comment>Warning; {0} = origin of the object, {1} = pages of the object, e.g. 1-3, 5</comment>
+  </data>
+  <data name="FooterMeasureFailed" xml:space="preserve">
+    <value>The footer of {0} could not be measured and is not printed: {1}</value>
+    <comment>Warning; {0} = origin of the object, {1} = error</comment>
+  </data>
+  <data name="FooterPrintFailed" xml:space="preserve">
+    <value>Unable to print the footer of {0}: {1}</value>
+    <comment>ConversionError.PrintFailed; {0} = origin of the object, {1} = error</comment>
+  </data>
+  <data name="FooterReplicateFailed" xml:space="preserve">
+    <value>The footer of {0} could not be prepared for the pages and is not printed: {1}</value>
+    <comment>Warning; {0} = origin of the object, {1} = error</comment>
+  </data>
+  <data name="HeaderClipped" xml:space="preserve">
+    <value>The header of {0} is higher than its strip on pages {1} of the object and is clipped: the height of the strip is measured on the document as it is loaded, which can hold sample text as long as the values.</value>
+    <comment>Warning; {0} = origin of the object, {1} = pages of the object, e.g. 1-3, 5</comment>
+  </data>
+  <data name="HeaderMeasureFailed" xml:space="preserve">
+    <value>The header of {0} could not be measured and is not printed: {1}</value>
+    <comment>Warning; {0} = origin of the object, {1} = error</comment>
+  </data>
+  <data name="HeaderPrintFailed" xml:space="preserve">
+    <value>Unable to print the header of {0}: {1}</value>
+    <comment>ConversionError.PrintFailed; {0} = origin of the object, {1} = error</comment>
+  </data>
+  <data name="HeaderReplicateFailed" xml:space="preserve">
+    <value>The header of {0} could not be prepared for the pages and is not printed: {1}</value>
+    <comment>Warning; {0} = origin of the object, {1} = error</comment>
+  </data>
+  <data name="HtmlSourceBaseLocationInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid base location: use a folder path or an absolute URL with the http or https scheme.</value>
+    <comment>{0} = base location given by the caller</comment>
+  </data>
+  <data name="HtmlSourceInMemory" xml:space="preserve">
+    <value>HTML in memory</value>
+    <comment>Description of an HTML source given as text</comment>
+  </data>
+  <data name="HtmlSourcePathEmpty" xml:space="preserve">
+    <value>The path of the HTML file is empty.</value>
+  </data>
+  <data name="HtmlSourcePathInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid file path.</value>
+    <comment>{0} = path given by the caller</comment>
+  </data>
+  <data name="HtmlSourceUrlInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid URL: use an absolute URL with the http, https or file scheme.</value>
+    <comment>{0} = URL given by the caller</comment>
+  </data>
+  <data name="ImageFormatIdUnknown" xml:space="preserve">
+    <value>{0} is not a valid image format identifier.</value>
+    <comment>{0} = identifier</comment>
+  </data>
+  <data name="JavaScriptConsoleMessage" xml:space="preserve">
+    <value>JavaScript console ({0}): {1}</value>
+    <comment>Debug of JavaScript; {0} = type of message (log, error, ...), {1} = text</comment>
+  </data>
+  <data name="JavaScriptError" xml:space="preserve">
+    <value>JavaScript error: {0}</value>
+    <comment>Debug of JavaScript; {0} = error not handled by the page</comment>
+  </data>
+  <data name="LengthInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid length: use a number with an optional unit (mm, cm, in, pt, px), for example 10mm or 1.5in.</value>
+    <comment>{0} = text to parse</comment>
+  </data>
+  <data name="LengthNotFinite" xml:space="preserve">
+    <value>The value of a length must be a finite number.</value>
+  </data>
+  <data name="LengthUnitIdUnknown" xml:space="preserve">
+    <value>{0} is not a valid identifier of a unit of length.</value>
+    <comment>{0} = identifier</comment>
+  </data>
+  <data name="LengthUnitSymbolUnknown" xml:space="preserve">
+    <value>"{0}" is not a known unit of length: use mm, cm, in, pt or px.</value>
+    <comment>{0} = symbol</comment>
+  </data>
+  <data name="LinkDestinationMissing" xml:space="preserve">
+    <value>The destination #{0} of the links to {1} does not exist or is not printed: the links lead to the start of the page.</value>
+    <comment>Debug; {0} = fragment of the destination, {1} = origin of the object of the destination</comment>
+  </data>
+  <data name="LinksFailed" xml:space="preserve">
+    <value>Unable to find the links of {0} to the other objects, which stay links to their address: {1}</value>
+    <comment>Warning; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="LoadErrorIgnored" xml:space="preserve">
+    <value>{0} was not loaded completely ({1}): the loaded content will be printed.</value>
+    <comment>LoadErrorHandling.Ignore; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="LoadErrorSkipped" xml:space="preserve">
+    <value>{0} was skipped because it could not be loaded: {1}</value>
+    <comment>LoadErrorHandling.Skip; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Unable to load {0}: {1}</value>
+    <comment>ConversionError.LoadFailed; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="LoadHttpStatus" xml:space="preserve">
+    <value>HTTP status {0}</value>
+    <comment>Load error; {0} = HTTP status code</comment>
+  </data>
+  <data name="MarginBottomGrown" xml:space="preserve">
+    <value>The bottom margin of {0} grows from {1:0.##} pt to {2:0.##} pt to make room for the footer.</value>
+    <comment>Debug; {0} = origin of the object, {1} = margin of the options in points, {2} = new margin in points</comment>
+  </data>
+  <data name="MarginTopGrown" xml:space="preserve">
+    <value>The top margin of {0} grows from {1:0.##} pt to {2:0.##} pt to make room for the header.</value>
+    <comment>Debug; {0} = origin of the object, {1} = margin of the options in points, {2} = new margin in points</comment>
+  </data>
+  <data name="MarkersFailed" xml:space="preserve">
+    <value>Unable to locate the destinations of the links and the headings in {0}: the links lead to the start of the page and the headings are left out of the bookmarks and the table of contents. {1}</value>
+    <comment>Warning; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="OptionAllowedPathInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid allowed path: it must not be empty.</value>
+    <comment>{0} = path given by the caller</comment>
+  </data>
+  <data name="OptionCookieInvalid" xml:space="preserve">
+    <value>The cookie "{0}" is not valid: the name must not be empty and can contain only letters, digits and the symbols !#$%&amp;'*+-.^_`|~, the value must not contain semicolons or control characters, and the path must be empty or start with /.</value>
+    <comment>{0} = name of the cookie</comment>
+  </data>
+  <data name="OptionCopiesNotPositive" xml:space="preserve">
+    <value>The number of copies must be at least 1.</value>
+  </data>
+  <data name="OptionCropInvalid" xml:space="preserve">
+    <value>The crop area must have coordinates not negative, and width and height greater than zero.</value>
+  </data>
+  <data name="OptionFontNameEmpty" xml:space="preserve">
+    <value>The font name of {0} is empty.</value>
+    <comment>{0} = Header or Footer</comment>
+  </data>
+  <data name="OptionFontSizeNotPositive" xml:space="preserve">
+    <value>The font size of {0} must be a number greater than zero.</value>
+    <comment>{0} = Header or Footer</comment>
+  </data>
+  <data name="OptionHeaderFooterTextAndHtml" xml:space="preserve">
+    <value>{0} has both texts and an HTML document: a header or footer is either text or HTML.</value>
+    <comment>{0} = Header or Footer</comment>
+  </data>
+  <data name="OptionHeaderNameInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid HTTP header name: it must not be empty and can contain only letters, digits and the symbols !#$%&amp;'*+-.^_`|~.</value>
+    <comment>{0} = name of the header</comment>
+  </data>
+  <data name="OptionHeaderValueInvalid" xml:space="preserve">
+    <value>The value of the HTTP header "{0}" is not set or contains line breaks.</value>
+    <comment>{0} = name of the header</comment>
+  </data>
+  <data name="OptionImageSizeOutOfRange" xml:space="preserve">
+    <value>The width and height of the image must be between 1 and {0} pixels.</value>
+    <comment>{0} = maximum size</comment>
+  </data>
+  <data name="OptionJavaScriptDelayNegative" xml:space="preserve">
+    <value>The JavaScript delay must not be negative.</value>
+  </data>
+  <data name="OptionLaunchTimeoutNotPositive" xml:space="preserve">
+    <value>The browser launch timeout must be greater than zero, or infinite.</value>
+  </data>
+  <data name="OptionLoadConcurrencyNotPositive" xml:space="preserve">
+    <value>The number of documents loaded at the same time must be at least 1.</value>
+  </data>
+  <data name="OptionMarginNegative" xml:space="preserve">
+    <value>The margins must not be negative.</value>
+  </data>
+  <data name="OptionObjectsMissing" xml:space="preserve">
+    <value>The document must contain at least one object.</value>
+  </data>
+  <data name="OptionObjectsOnlyTableOfContents" xml:space="preserve">
+    <value>The document must contain at least one page or cover besides the tables of contents.</value>
+  </data>
+  <data name="OptionOutlineDepthNegative" xml:space="preserve">
+    <value>The outline depth must not be negative.</value>
+  </data>
+  <data name="OptionPageSizeIncomplete" xml:space="preserve">
+    <value>The custom page width and height must be set together.</value>
+  </data>
+  <data name="OptionPageSizeNotPositive" xml:space="preserve">
+    <value>The page width and height must be greater than zero.</value>
+  </data>
+  <data name="OptionPasswordWithoutUserName" xml:space="preserve">
+    <value>The option {0} is set without a user name.</value>
+    <comment>{0} = name of the option property of the password</comment>
+  </data>
+  <data name="OptionPostNotAllowed" xml:space="preserve">
+    <value>POST fields are allowed only for objects loaded from an http or https URL, not for {0}.</value>
+    <comment>{0} = description of the object</comment>
+  </data>
+  <data name="OptionPrintableAreaEmpty" xml:space="preserve">
+    <value>The margins leave no printable area on the page.</value>
+  </data>
+  <data name="OptionProxyBypassInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid proxy bypass rule: it must not be empty or contain spaces, commas or semicolons.</value>
+    <comment>{0} = rule given by the caller</comment>
+  </data>
+  <data name="OptionProxyCredentialsNotSupported" xml:space="preserve">
+    <value>The proxy {0} does not accept credentials: the browser cannot authenticate with a SOCKS proxy.</value>
+    <comment>{0} = URI of the server</comment>
+  </data>
+  <data name="OptionProxyServerInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid proxy server: use scheme://host[:port] with the scheme http, https, socks4 or socks5, without path, query or credentials.</value>
+    <comment>{0} = URI of the server</comment>
+  </data>
+  <data name="OptionQualityOutOfRange" xml:space="preserve">
+    <value>The quality must be between {0} and {1}.</value>
+    <comment>{0} = minimum quality, {1} = maximum quality</comment>
+  </data>
+  <data name="OptionReplacementNameInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid replacement name: it must not be empty or contain spaces or square brackets.</value>
+    <comment>{0} = name of the replacement</comment>
+  </data>
+  <data name="OptionReplacementNameReserved" xml:space="preserve">
+    <value>The replacement name "{0}" is the name of a variable of the page.</value>
+    <comment>{0} = name of the replacement</comment>
+  </data>
+  <data name="OptionSpacingNegative" xml:space="preserve">
+    <value>The spacing of {0} must not be negative.</value>
+    <comment>{0} = Header or Footer</comment>
+  </data>
+  <data name="OptionTimeoutNotPositive" xml:space="preserve">
+    <value>The timeout must be greater than zero, or infinite.</value>
+  </data>
+  <data name="OptionTocLevelIndentationNegative" xml:space="preserve">
+    <value>The level indentation of the table of contents must not be negative.</value>
+  </data>
+  <data name="OptionTocStyleSheetEmpty" xml:space="preserve">
+    <value>The path of the XSL style sheet of the table of contents must not be empty.</value>
+  </data>
+  <data name="OptionTocTextSizeShrinkInvalid" xml:space="preserve">
+    <value>The text size shrink of the table of contents must be a finite number greater than zero.</value>
+  </data>
+  <data name="OptionTransparentNotSupported" xml:space="preserve">
+    <value>The format {0} does not support transparency: use PNG or WebP.</value>
+    <comment>{0} = name of the image format</comment>
+  </data>
+  <data name="OptionValueMissing" xml:space="preserve">
+    <value>The option {0} is not set.</value>
+    <comment>{0} = name of the option property</comment>
+  </data>
+  <data name="OptionZoomOutOfRange" xml:space="preserve">
+    <value>The zoom factor must be between {0} and {1}.</value>
+    <comment>{0} = minimum zoom, {1} = maximum zoom</comment>
+  </data>
+  <data name="OutputFailed" xml:space="preserve">
+    <value>Unable to write the result of the conversion to {0}: {1}</value>
+    <comment>ConversionError.OutputFailed; {0} = file path or OutputStream, {1} = error</comment>
+  </data>
+  <data name="OutputPathEmpty" xml:space="preserve">
+    <value>The path of the output file is empty.</value>
+  </data>
+  <data name="OutputStreamName" xml:space="preserve">
+    <value>the output stream</value>
+    <comment>Destination of OutputFailed when the PDF is written to a stream</comment>
+  </data>
+  <data name="PaperSizeIdUnknown" xml:space="preserve">
+    <value>{0} is not a valid identifier of a page size.</value>
+    <comment>{0} = identifier</comment>
+  </data>
+  <data name="PaperSizeNameUnknown" xml:space="preserve">
+    <value>"{0}" is not a known page size.</value>
+    <comment>{0} = name</comment>
+  </data>
+  <data name="PostFieldNameEmpty" xml:space="preserve">
+    <value>The name of a POST field is empty.</value>
+  </data>
+  <data name="PostFieldPathEmpty" xml:space="preserve">
+    <value>The path of the file of a POST field is empty.</value>
+  </data>
+  <data name="PostFileFailed" xml:space="preserve">
+    <value>{0}: the files of the POST fields could not be read: {1}</value>
+    <comment>Error before the loading; {0} = origin of the object, {1} = description of the error, with the path of the file</comment>
+  </data>
+  <data name="PrintFailed" xml:space="preserve">
+    <value>Unable to print {0}: {1}</value>
+    <comment>ConversionError.PrintFailed; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="PrintFontCheckFailed" xml:space="preserve">
+    <value>Unable to check the fonts of the PDF of {0}: {1}</value>
+    <comment>Debug; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="PrintNoContentArea" xml:space="preserve">
+    <value>Unable to print {0}: with the header and the footer, the top and bottom margins ({1:0.##} pt and {2:0.##} pt) leave no space for the content on a page {3:0.##} pt high.</value>
+    <comment>ConversionError.PrintFailed; {0} = origin of the object, {1} = top margin in points, {2} = bottom margin in points, {3} = height of the page in points</comment>
+  </data>
+  <data name="PrintNoFonts" xml:space="preserve">
+    <value>The PDF of {0} contains no text although the page has visible text: probably no font is installed on the system.</value>
+    <comment>Warning; {0} = origin</comment>
+  </data>
+  <data name="PrintPageSizeFailed" xml:space="preserve">
+    <value>Unable to apply the page size and margins to {0}, which may be printed with the orientation and margins of its style sheets: {1}</value>
+    <comment>Warning; {0} = origin, {1} = error</comment>
+  </data>
+  <data name="PrintPageSizeNotFirst" xml:space="preserve">
+    <value>The page size and margins could not be added before the style sheets of {0}, probably because of its Content Security Policy: some of its important @page rules may still set the orientation or the margins.</value>
+    <comment>Debug; {0} = origin</comment>
+  </data>
+  <data name="ResourceError" xml:space="preserve">
+    <value>the resource {0} could not be loaded ({1})</value>
+    <comment>Error of LoadFailed and LoadErrorSkipped for a resource; {0} = URL of the resource, {1} = network error code or HTTP status</comment>
+  </data>
+  <data name="ResourceLoadFailed" xml:space="preserve">
+    <value>{0}: the resource {1} could not be loaded ({2}); the page is printed without it.</value>
+    <comment>Warning of LoadOptions.ResourceErrorHandling Ignore; {0} = origin of the document, {1} = URL of the resource, {2} = network error code or HTTP status</comment>
+  </data>
+  <data name="RunScriptFailed" xml:space="preserve">
+    <value>Error in the script {0}: {1}</value>
+    <comment>Warning; {0} = position of the script in the options, from 1, {1} = error</comment>
+  </data>
+  <data name="SmartWidthLimitReached" xml:space="preserve">
+    <value>The content of {0} is wider than the maximum size of {1} pixels: the image is cut at {1} pixels.</value>
+    <comment>Warning; {0} = origin, {1} = maximum size</comment>
+  </data>
+  <data name="SmartWidthNotStable" xml:space="preserve">
+    <value>The width of {0} did not become stable after widening the window {1} times: the image is {2} pixels wide and the content beyond is cut.</value>
+    <comment>Warning; {0} = origin, {1} = widenings, {2} = width of the image</comment>
+  </data>
+  <data name="TableOfContentsDescription" xml:space="preserve">
+    <value>table of contents</value>
+    <comment>Description of a table of contents object in the messages</comment>
+  </data>
+  <data name="TableOfContentsTitle" xml:space="preserve">
+    <value>Table of Contents</value>
+    <comment>Default title of a table of contents</comment>
+  </data>
+  <data name="TocDefaultStyleSheet" xml:space="preserve">
+    <value>the default style sheet</value>
+    <comment>Description of the default XSL style sheet in TocTransformFailed</comment>
+  </data>
+  <data name="TocNotStable" xml:space="preserve">
+    <value>The number of pages of the tables of contents did not settle after {0} passes: their page numbers may be wrong.</value>
+    <comment>Warning; {0} = number of passes</comment>
+  </data>
+  <data name="TocPagesChanged" xml:space="preserve">
+    <value>The table of contents {0} of the document has {2} pages instead of {1}: the tables of contents are generated again.</value>
+    <comment>Debug; {0} = position of the table of contents among the tables of contents, from 1, {1} = pages expected, {2} = pages printed</comment>
+  </data>
+  <data name="TocStyleSheetFailed" xml:space="preserve">
+    <value>Unable to load the XSL style sheet {0}: {1}</value>
+    <comment>ConversionError.LoadFailed; {0} = path, {1} = error, with line and column if known</comment>
+  </data>
+  <data name="TocTransformFailed" xml:space="preserve">
+    <value>Unable to generate the table of contents with {0}: {1}</value>
+    <comment>ConversionError.LoadFailed; {0} = path of the style sheet or TocDefaultStyleSheet, {1} = error</comment>
+  </data>
+  <data name="UserStyleSheetFailed" xml:space="preserve">
+    <value>Unable to apply the user style sheet {0}: {1}</value>
+    <comment>Warning; {0} = path or URL of the style sheet, {1} = error</comment>
+  </data>
+  <data name="ViewportSizeInvalid" xml:space="preserve">
+    <value>"{0}" is not a valid viewport size: use width x height in pixels, for example 1280x1024.</value>
+    <comment>{0} = text to parse</comment>
+  </data>
+  <data name="ViewportSizeNotPositive" xml:space="preserve">
+    <value>The width and height of the viewport must be greater than zero.</value>
+  </data>
+</root>

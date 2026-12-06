@@ -1,0 +1,20 @@
+<!--
+  Installation test of the NuGet package of the library: build/Test-Install.ps1 copies this project to an empty folder,
+  outside the solution, with a nuget.config that adds the folder of the artifacts as a package source, and runs it.
+  The version of the package is given with -p:OSKHtmlToPdfVersion=<version>.
+-->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFrameworks>net48;net10.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OSKHtmlToPdf" Version="$(OSKHtmlToPdfVersion)" />
+  </ItemGroup>
+
+</Project>

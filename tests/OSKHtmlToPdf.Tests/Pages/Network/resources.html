@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Resources</title>
+    <link rel="stylesheet" href="missing.css">
+    <link rel="prefetch" href="/status/404?prefetch">
+    <script src="http://oskhtmltopdf-unreachable.invalid/script.js"></script>
+</head>
+<body>
+    <p>RESOURCES-PAGE</p>
+    <img src="image.svg" width="60" height="30" alt="">
+    <img src="/status/404?image" width="60" height="30" alt="">
+    <iframe src="/status/500?frame" width="200" height="100"></iframe>
+    <script>
+        fetch('/status/404?fetch').catch(function () { });
+
+        var request = new XMLHttpRequest();
+        request.open('GET', '/status/404?xhr');
+        request.send();
+
+        // Image requested during the JavaScript delay
+        setTimeout(function () {
+            var image = new Image();
+            image.src = '/status/410?delayed';
+            document.body.appendChild(image);
+        }, 50);
+    </script>
+</body>
+</html>

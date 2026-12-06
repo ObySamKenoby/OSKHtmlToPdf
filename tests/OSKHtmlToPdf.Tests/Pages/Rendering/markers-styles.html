@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Markers and page styles</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { font: 16px/1.4 sans-serif; }
+        p, h2, div { margin: 0 0 12px 0; }
+
+        /* Rules of the page that would hide, move or fill the markers without protection */
+        a { display: none !important; position: static !important; padding: 20px !important; }
+        a::before { content: "BEFORETEXT" !important; display: block !important; }
+        a::after { content: "AFTERTEXT"; }
+        [href] { visibility: hidden !important; width: 300px !important; }
+        span { display: block !important; position: static !important; margin: 30px !important; border: 2px solid #000 !important; }
+        h2 > :first-child, p > :first-child { font-size: 30px; }
+    </style>
+</head>
+<body>
+    <h2 id="heading"><b data-token="HEADINGTOKEN">HEADINGTOKEN</b> title</h2>
+    <p id="paragraph"><b data-token="PARAGRAPHTOKEN">PARAGRAPHTOKEN</b> paragraph text</p>
+    <div id="emptydiv"></div>
+    <p><b data-token="EMPTYDIVTOKEN">EMPTYDIVTOKEN</b> after an empty element with id</p>
+    <p>LASTTOKEN</p>
+</body>
+</html>

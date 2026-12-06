@@ -1,0 +1,58 @@
+<Project>
+    <!-- Properties shared by the projects in src, which are published as packages -->
+
+    <!-- Import the properties shared by all the projects of the solution -->
+    <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+    <PropertyGroup>
+        <Authors>Samuele Gaggioli</Authors>
+        <Company>OSK Soft</Company>
+        <Copyright>Copyright 2026 OSK Soft di Samuele Gaggioli</Copyright>
+        <PackageLicenseExpression>BSD-3-Clause</PackageLicenseExpression>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+
+        <!-- Single version for the library and the command line program, which are released together -->
+        <VersionPrefix>0.9.0</VersionPrefix>
+
+        <!-- Public repository. No RepositoryCommit and no Source Link: the public copy is filtered from the development
+             repository, so its commits differ from the ones of the build -->
+        <PackageProjectUrl>https://github.com/ObySamKenoby/OSKHtmlToPdf</PackageProjectUrl>
+        <RepositoryUrl>https://github.com/ObySamKenoby/OSKHtmlToPdf</RepositoryUrl>
+        <RepositoryType>git</RepositoryType>
+        <EnableSourceLink>false</EnableSourceLink>
+        <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+
+        <!-- Short README of each package (PACKAGE.md next to the project, with absolute links: nuget.org does not resolve the
+             relative ones) -->
+        <PackageReadmeFile>PACKAGE.md</PackageReadmeFile>
+
+        <!-- Symbols: .snupkg with the portable PDB and the sources embedded in it. The scripts build with
+             ContinuousIntegrationBuild=true for a deterministic build. -->
+        <IncludeSymbols>true</IncludeSymbols>
+        <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+        <DebugType>portable</DebugType>
+        <EmbedAllSources>true</EmbedAllSources>
+    </PropertyGroup>
+
+    <!-- Normalize also the paths of the shared sources outside the project folder (polyfills): without it the published PDB
+         and its embedded sources would contain the local path of the build -->
+    <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+        <PathMap>$(PathMap),$(MSBuildThisFileDirectory)Shared=Shared:\</PathMap>
+    </PropertyGroup>
+
+    <!-- Files at the root of every package: README of the package, license and notices of the third party components.
+         Items are evaluated after all the properties, so the condition sees IsPackable of the project. -->
+    <ItemGroup Condition="'$(IsPackable)' == 'true'">
+        <None Include="$(MSBuildProjectDirectory)\PACKAGE.md" Pack="true" PackagePath="\" Visible="false" />
+        <None Include="$(MSBuildThisFileDirectory)..\LICENSE" Pack="true" PackagePath="\" Visible="false" />
+        <None Include="$(MSBuildThisFileDirectory)..\THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="\" Visible="false" />
+        <None Include="$(MSBuildThisFileDirectory)..\THIRD-PARTY-NOTICES-DOTNET.txt" Pack="true" PackagePath="\" Visible="false" />
+    </ItemGroup>
+
+    <!-- Polyfills for the frameworks without the types required by the compiler (record, init, nullable attributes): a single
+         copy of internal types, linked into each project, so the library and the command line program do not conflict.
+         Items are evaluated after all the properties, so the condition sees the TargetFramework of the project. -->
+    <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0' Or '$(TargetFramework)' == 'net48'">
+        <Compile Include="$(MSBuildThisFileDirectory)Shared\Polyfills\*.cs" LinkBase="Polyfills" />
+    </ItemGroup>
+</Project>

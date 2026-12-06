@@ -1,0 +1,6 @@
+/* Imports a style sheet outside the folder of the page, for the tests of the access to the local files */
+@import url("../Loading/style.css");
+
+:root {
+    --network-css-loaded: yes;
+}

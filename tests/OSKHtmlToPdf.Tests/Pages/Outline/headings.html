@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Outline headings</title>
+    <style>
+        body    { font-family: sans-serif; }
+        .spacer { height: 700px; }
+        .upper  { text-transform: uppercase; }
+    </style>
+</head>
+<body>
+    <!-- Headings of the outline: levels skipped, texts with line breaks, transformations, hidden descendants and images,
+         hidden and empty headings, a heading that is also a destination; the first word of each heading is its token -->
+    <h1>Alpha chapter</h1>
+    <p>Introduction of the first chapter.</p>
+    <h3>Bravo skipped</h3>
+    <div class="spacer"></div>
+    <h2>Charlie<br>second line</h2>
+    <h2 class="upper">Delta upper</h2>
+    <h2 style="display: none">Hidden none</h2>
+    <h2 style="visibility: hidden">Hidden visibility</h2>
+    <h2 style="opacity: 0">Hidden opacity</h2>
+    <h2></h2>
+    <h3>Echo <span style="display: none">invisible</span>visible</h3>
+    <h4>Foxtrot <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='10'/%3E" alt="picture"> image</h4>
+    <div class="spacer"></div>
+    <h1>Golf    spaced
+        out</h1>
+    <h5>Hotel deep</h5>
+    <h6>India deepest</h6>
+    <h2 id="target">Juliett target</h2>
+    <details><summary>Closed details</summary><h3>Kilo in details</h3></details>
+    <div class="spacer"></div>
+    <h1>Lima last</h1>
+    <p>End of the page.</p>
+</body>
+</html>

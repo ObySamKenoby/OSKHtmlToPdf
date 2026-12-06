@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Viewport</title>
+    <style>
+        html, body { margin: 0; }
+        #hero    { height: 100vh; background: rgb(255, 0, 0); }
+        #fixed   { position: fixed; top: 0; right: 0; width: 40px; height: 40px; background: rgb(0, 0, 255); }
+        #content { height: 2000px; background: rgb(0, 128, 0); }
+    </style>
+</head>
+<body>
+    <!-- Section as high as the window, element fixed at the top right corner, content below the window -->
+    <div id="hero"></div>
+    <div id="fixed"></div>
+    <div id="content"></div>
+</body>
+</html>

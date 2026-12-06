@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Header</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { display: flex; align-items: center; gap: 8px; font: 12px/16px sans-serif; }
+        #logo { width: 40px; height: 20px; }
+        #runs { font-weight: bold; }
+    </style>
+    <script>
+        // Counts the runs of the scripts of the document: the copies of the strips must not run them again
+        window.runCount = (window.runCount || 0) + 1;
+    </script>
+</head>
+<body>
+    <img id="logo" src="logo.svg" alt="">
+    <canvas id="drawing" width="16" height="16"></canvas>
+    <span>PAGE<span class="page">0</span>OF<span class="topage">0</span></span>
+    <span>CUSTOMER<span class="customer">SAMPLE</span></span>
+    <span id="runs">RUNS0</span>
+    <script>
+        document.getElementById('runs').textContent = 'RUNS' + window.runCount;
+
+        var drawing = document.getElementById('drawing').getContext('2d');
+        drawing.fillStyle = '#ff0000';
+        drawing.fillRect(0, 0, 16, 16);
+    </script>
+</body>
+</html>

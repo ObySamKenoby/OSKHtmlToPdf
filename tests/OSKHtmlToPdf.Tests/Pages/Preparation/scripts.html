@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Preparation</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { font: 20px/1 sans-serif; }
+    </style>
+</head>
+<body>
+    <p id="static">STATICTOKEN</p>
+    <script>
+        document.getElementById('static').textContent = 'SCRIPTTOKEN';
+        document.body.insertAdjacentHTML('beforeend', '<p>VIEWPORT' + window.innerWidth + 'x' + window.innerHeight + '</p>');
+        setTimeout(function () {
+            document.body.insertAdjacentHTML('beforeend', '<p>DELAYEDTOKEN</p>');
+            window.status = 'READY';
+        }, 1000);
+    </script>
+</body>
+</html>

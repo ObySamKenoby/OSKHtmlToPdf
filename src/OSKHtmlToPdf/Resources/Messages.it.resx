@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BrowserDownloadFailed" xml:space="preserve">
+    <value>Impossibile scaricare chrome-headless-shell {0} in "{1}": {2}</value>
+  </data>
+  <data name="BrowserExplicitPathNotFound" xml:space="preserve">
+    <value>Il browser "{0}" non esiste.</value>
+  </data>
+  <data name="BrowserLaunchFailed" xml:space="preserve">
+    <value>Impossibile avviare il browser "{0}": {1}</value>
+  </data>
+  <data name="BrowserLaunchFailedLinuxHint" xml:space="preserve">
+    <value>Su Linux verificare che le librerie di sistema richieste dal browser siano installate. Se si esegue come root, disattivare la sandbox (--no-sandbox nella riga di comando, BrowserOptions.Sandbox nella libreria).</value>
+  </data>
+  <data name="BrowserNotFound" xml:space="preserve">
+    <value>Nessun browser trovato. Installare chrome-headless-shell {0} con il comando install-browser (BrowserInstaller.Install nella libreria), indicare il percorso di un browser nelle opzioni o nella variabile d'ambiente {1}, oppure installare Chrome, Edge o Chromium.</value>
+  </data>
+  <data name="BrowserVariablePathNotFound" xml:space="preserve">
+    <value>Il browser "{0}" indicato nella variabile d'ambiente {1} non esiste.</value>
+  </data>
+  <data name="CaptureAreaEmpty" xml:space="preserve">
+    <value>Il ritaglio è fuori dalla pagina di {0} × {1} pixel: l'immagine sarebbe vuota.</value>
+  </data>
+  <data name="CaptureAreaTooLarge" xml:space="preserve">
+    <value>L'immagine di {0} × {1} pixel supera la dimensione massima di {2} pixel per lato.</value>
+  </data>
+  <data name="CaptureFailed" xml:space="preserve">
+    <value>Impossibile catturare l'immagine di {0}: {1}</value>
+  </data>
+  <data name="CompositionFailed" xml:space="preserve">
+    <value>Impossibile comporre il documento PDF: {0}</value>
+  </data>
+  <data name="CookieFileCookieInvalid" xml:space="preserve">
+    <value>Il cookie "{0}" non si può scrivere in un file dei cookie: non ha un dominio, oppure un campo contiene tabulazioni o ritorni a capo.</value>
+  </data>
+  <data name="CookieFileLineInvalid" xml:space="preserve">
+    <value>La riga {0} del file dei cookie {1} non è valida: un cookie richiede sette campi separati da tabulazioni (dominio, TRUE o FALSE, percorso, TRUE o FALSE, scadenza, nome, valore).</value>
+  </data>
+  <data name="CookieNotCollected" xml:space="preserve">
+    <value>Il cookie "{0}" di {1} è escluso dai cookie raccolti: il suo nome o la sua scadenza non si possono rappresentare.</value>
+  </data>
+  <data name="CookiesNotCollected" xml:space="preserve">
+    <value>Non è stato possibile leggere i cookie del browser: {0}</value>
+  </data>
+  <data name="CookiesNotSet" xml:space="preserve">
+    <value>Non è stato possibile impostare i cookie nel browser: {0}</value>
+  </data>
+  <data name="ErrorBrowserDisconnected" xml:space="preserve">
+    <value>Il browser si è arrestato durante la conversione.</value>
+  </data>
+  <data name="ErrorNoImageToCapture" xml:space="preserve">
+    <value>Non c'è un'immagine da catturare: la pagina è stata omessa per un errore di caricamento.</value>
+  </data>
+  <data name="ErrorNoPageToPrint" xml:space="preserve">
+    <value>Non ci sono pagine da stampare: tutti gli oggetti sono stati omessi per un errore di caricamento.</value>
+  </data>
+  <data name="ErrorTimeout" xml:space="preserve">
+    <value>La conversione non è terminata entro il limite di {0} secondi.</value>
+  </data>
+  <data name="FileAccessBlocked" xml:space="preserve">
+    <value>{0} non può leggere il file locale {1}, che è fuori dalla cartella del documento e dai percorsi ammessi: il file non viene caricato.</value>
+  </data>
+  <data name="FooterClipped" xml:space="preserve">
+    <value>Il piè di pagina di {0} è più alto della sua striscia nelle pagine {1} dell'oggetto e viene tagliato: l'altezza della striscia si misura sul documento così come viene caricato, che può contenere un testo d'esempio lungo quanto i valori.</value>
+  </data>
+  <data name="FooterMeasureFailed" xml:space="preserve">
+    <value>Impossibile misurare il piè di pagina di {0}, che non viene stampato: {1}</value>
+  </data>
+  <data name="FooterPrintFailed" xml:space="preserve">
+    <value>Impossibile stampare il piè di pagina di {0}: {1}</value>
+  </data>
+  <data name="FooterReplicateFailed" xml:space="preserve">
+    <value>Impossibile preparare per le pagine il piè di pagina di {0}, che non viene stampato: {1}</value>
+  </data>
+  <data name="HeaderClipped" xml:space="preserve">
+    <value>L'intestazione di {0} è più alta della sua striscia nelle pagine {1} dell'oggetto e viene tagliata: l'altezza della striscia si misura sul documento così come viene caricato, che può contenere un testo d'esempio lungo quanto i valori.</value>
+  </data>
+  <data name="HeaderMeasureFailed" xml:space="preserve">
+    <value>Impossibile misurare l'intestazione di {0}, che non viene stampata: {1}</value>
+  </data>
+  <data name="HeaderPrintFailed" xml:space="preserve">
+    <value>Impossibile stampare l'intestazione di {0}: {1}</value>
+  </data>
+  <data name="HeaderReplicateFailed" xml:space="preserve">
+    <value>Impossibile preparare per le pagine l'intestazione di {0}, che non viene stampata: {1}</value>
+  </data>
+  <data name="HtmlSourceBaseLocationInvalid" xml:space="preserve">
+    <value>"{0}" non è una posizione di base valida: indicare il percorso di una cartella o un URL assoluto con schema http o https.</value>
+  </data>
+  <data name="HtmlSourceInMemory" xml:space="preserve">
+    <value>HTML in memoria</value>
+  </data>
+  <data name="HtmlSourcePathEmpty" xml:space="preserve">
+    <value>Il percorso del file HTML è vuoto.</value>
+  </data>
+  <data name="HtmlSourcePathInvalid" xml:space="preserve">
+    <value>"{0}" non è un percorso di file valido.</value>
+  </data>
+  <data name="HtmlSourceUrlInvalid" xml:space="preserve">
+    <value>"{0}" non è un URL valido: indicare un URL assoluto con schema http, https o file.</value>
+  </data>
+  <data name="ImageFormatIdUnknown" xml:space="preserve">
+    <value>{0} non è un identificativo valido di formato dell'immagine.</value>
+  </data>
+  <data name="JavaScriptConsoleMessage" xml:space="preserve">
+    <value>Console JavaScript ({0}): {1}</value>
+  </data>
+  <data name="JavaScriptError" xml:space="preserve">
+    <value>Errore JavaScript: {0}</value>
+  </data>
+  <data name="LengthInvalid" xml:space="preserve">
+    <value>"{0}" non è una lunghezza valida: indicare un numero con l'unità di misura facoltativa (mm, cm, in, pt, px), per esempio 10mm o 1.5in.</value>
+  </data>
+  <data name="LengthNotFinite" xml:space="preserve">
+    <value>Il valore di una lunghezza deve essere un numero finito.</value>
+  </data>
+  <data name="LengthUnitIdUnknown" xml:space="preserve">
+    <value>{0} non è un identificativo valido di unità di lunghezza.</value>
+  </data>
+  <data name="LengthUnitSymbolUnknown" xml:space="preserve">
+    <value>"{0}" non è un'unità di lunghezza conosciuta: usare mm, cm, in, pt o px.</value>
+  </data>
+  <data name="LinkDestinationMissing" xml:space="preserve">
+    <value>La destinazione #{0} dei link verso {1} non esiste o non è stampata: i link portano all'inizio della pagina.</value>
+  </data>
+  <data name="LinksFailed" xml:space="preserve">
+    <value>Impossibile trovare i link di {0} verso gli altri oggetti, che restano link al loro indirizzo: {1}</value>
+  </data>
+  <data name="LoadErrorIgnored" xml:space="preserve">
+    <value>{0} non è stato caricato completamente ({1}): verrà stampato il contenuto caricato.</value>
+  </data>
+  <data name="LoadErrorSkipped" xml:space="preserve">
+    <value>{0} è stato omesso perché non è stato possibile caricarlo: {1}</value>
+  </data>
+  <data name="LoadFailed" xml:space="preserve">
+    <value>Impossibile caricare {0}: {1}</value>
+  </data>
+  <data name="LoadHttpStatus" xml:space="preserve">
+    <value>stato HTTP {0}</value>
+  </data>
+  <data name="MarginBottomGrown" xml:space="preserve">
+    <value>Il margine inferiore di {0} cresce da {1:0.##} pt a {2:0.##} pt per fare spazio al piè di pagina.</value>
+  </data>
+  <data name="MarginTopGrown" xml:space="preserve">
+    <value>Il margine superiore di {0} cresce da {1:0.##} pt a {2:0.##} pt per fare spazio all'intestazione.</value>
+  </data>
+  <data name="MarkersFailed" xml:space="preserve">
+    <value>Impossibile individuare le destinazioni dei link e i titoli in {0}: i link portano all'inizio della pagina e i titoli restano fuori dai segnalibri e dal sommario. {1}</value>
+  </data>
+  <data name="OptionAllowedPathInvalid" xml:space="preserve">
+    <value>"{0}" non è un percorso ammesso valido: non deve essere vuoto.</value>
+  </data>
+  <data name="OptionCookieInvalid" xml:space="preserve">
+    <value>Il cookie "{0}" non è valido: il nome non deve essere vuoto e può contenere solo lettere, cifre e i simboli !#$%&amp;'*+-.^_`|~, il valore non deve contenere punti e virgola o caratteri di controllo, e il percorso deve essere vuoto o iniziare con /.</value>
+  </data>
+  <data name="OptionCopiesNotPositive" xml:space="preserve">
+    <value>Il numero di copie deve essere almeno 1.</value>
+  </data>
+  <data name="OptionCropInvalid" xml:space="preserve">
+    <value>Il ritaglio deve avere coordinate non negative, e larghezza e altezza maggiori di zero.</value>
+  </data>
+  <data name="OptionFontNameEmpty" xml:space="preserve">
+    <value>Il nome del carattere di {0} è vuoto.</value>
+  </data>
+  <data name="OptionFontSizeNotPositive" xml:space="preserve">
+    <value>La dimensione del carattere di {0} deve essere un numero maggiore di zero.</value>
+  </data>
+  <data name="OptionHeaderFooterTextAndHtml" xml:space="preserve">
+    <value>{0} ha sia testi sia un documento HTML: un'intestazione o un piè di pagina è testuale oppure HTML.</value>
+  </data>
+  <data name="OptionHeaderNameInvalid" xml:space="preserve">
+    <value>"{0}" non è un nome valido di intestazione HTTP: non deve essere vuoto e può contenere solo lettere, cifre e i simboli !#$%&amp;'*+-.^_`|~.</value>
+  </data>
+  <data name="OptionHeaderValueInvalid" xml:space="preserve">
+    <value>Il valore dell'intestazione HTTP "{0}" non è impostato o contiene ritorni a capo.</value>
+  </data>
+  <data name="OptionImageSizeOutOfRange" xml:space="preserve">
+    <value>La larghezza e l'altezza dell'immagine devono essere comprese tra 1 e {0} pixel.</value>
+  </data>
+  <data name="OptionJavaScriptDelayNegative" xml:space="preserve">
+    <value>Il ritardo JavaScript non può essere negativo.</value>
+  </data>
+  <data name="OptionLaunchTimeoutNotPositive" xml:space="preserve">
+    <value>Il timeout di avvio del browser deve essere maggiore di zero, oppure infinito.</value>
+  </data>
+  <data name="OptionLoadConcurrencyNotPositive" xml:space="preserve">
+    <value>Il numero di documenti caricati contemporaneamente deve essere almeno 1.</value>
+  </data>
+  <data name="OptionMarginNegative" xml:space="preserve">
+    <value>I margini non possono essere negativi.</value>
+  </data>
+  <data name="OptionObjectsMissing" xml:space="preserve">
+    <value>Il documento deve contenere almeno un oggetto.</value>
+  </data>
+  <data name="OptionObjectsOnlyTableOfContents" xml:space="preserve">
+    <value>Il documento deve contenere almeno una pagina o una copertina oltre ai sommari.</value>
+  </data>
+  <data name="OptionOutlineDepthNegative" xml:space="preserve">
+    <value>La profondità dei segnalibri non può essere negativa.</value>
+  </data>
+  <data name="OptionPageSizeIncomplete" xml:space="preserve">
+    <value>La larghezza e l'altezza personalizzate della pagina vanno impostate insieme.</value>
+  </data>
+  <data name="OptionPageSizeNotPositive" xml:space="preserve">
+    <value>La larghezza e l'altezza della pagina devono essere maggiori di zero.</value>
+  </data>
+  <data name="OptionPasswordWithoutUserName" xml:space="preserve">
+    <value>L'opzione {0} è impostata senza un nome utente.</value>
+  </data>
+  <data name="OptionPostNotAllowed" xml:space="preserve">
+    <value>I campi POST sono ammessi solo per gli oggetti caricati da un URL http o https, non per {0}.</value>
+  </data>
+  <data name="OptionPrintableAreaEmpty" xml:space="preserve">
+    <value>I margini non lasciano alcuna area stampabile sulla pagina.</value>
+  </data>
+  <data name="OptionProxyBypassInvalid" xml:space="preserve">
+    <value>"{0}" non è una regola valida di esclusione dal proxy: non deve essere vuota né contenere spazi, virgole o punti e virgola.</value>
+  </data>
+  <data name="OptionProxyCredentialsNotSupported" xml:space="preserve">
+    <value>Il proxy {0} non accetta credenziali: il browser non può autenticarsi con un proxy SOCKS.</value>
+  </data>
+  <data name="OptionProxyServerInvalid" xml:space="preserve">
+    <value>"{0}" non è un server proxy valido: usa schema://host[:porta] con lo schema http, https, socks4 o socks5, senza percorso, query o credenziali.</value>
+  </data>
+  <data name="OptionQualityOutOfRange" xml:space="preserve">
+    <value>La qualità deve essere compresa tra {0} e {1}.</value>
+  </data>
+  <data name="OptionReplacementNameInvalid" xml:space="preserve">
+    <value>"{0}" non è un nome valido di sostituzione: non deve essere vuoto né contenere spazi o parentesi quadre.</value>
+  </data>
+  <data name="OptionReplacementNameReserved" xml:space="preserve">
+    <value>Il nome di sostituzione "{0}" è il nome di una variabile della pagina.</value>
+  </data>
+  <data name="OptionSpacingNegative" xml:space="preserve">
+    <value>La distanza di {0} non deve essere negativa.</value>
+  </data>
+  <data name="OptionTimeoutNotPositive" xml:space="preserve">
+    <value>Il timeout deve essere maggiore di zero, oppure infinito.</value>
+  </data>
+  <data name="OptionTocLevelIndentationNegative" xml:space="preserve">
+    <value>Il rientro dei livelli del sommario non può essere negativo.</value>
+  </data>
+  <data name="OptionTocStyleSheetEmpty" xml:space="preserve">
+    <value>Il percorso del foglio XSL del sommario non può essere vuoto.</value>
+  </data>
+  <data name="OptionTocTextSizeShrinkInvalid" xml:space="preserve">
+    <value>Il fattore di riduzione del testo del sommario deve essere un numero finito maggiore di zero.</value>
+  </data>
+  <data name="OptionTransparentNotSupported" xml:space="preserve">
+    <value>Il formato {0} non supporta la trasparenza: usa PNG o WebP.</value>
+  </data>
+  <data name="OptionValueMissing" xml:space="preserve">
+    <value>L'opzione {0} non è impostata.</value>
+  </data>
+  <data name="OptionZoomOutOfRange" xml:space="preserve">
+    <value>Il fattore di zoom deve essere compreso tra {0} e {1}.</value>
+  </data>
+  <data name="OutputFailed" xml:space="preserve">
+    <value>Impossibile scrivere il risultato della conversione in {0}: {1}</value>
+  </data>
+  <data name="OutputPathEmpty" xml:space="preserve">
+    <value>Il percorso del file di uscita è vuoto.</value>
+  </data>
+  <data name="OutputStreamName" xml:space="preserve">
+    <value>il flusso di uscita</value>
+  </data>
+  <data name="PaperSizeIdUnknown" xml:space="preserve">
+    <value>{0} non è un identificativo valido di formato della pagina.</value>
+  </data>
+  <data name="PaperSizeNameUnknown" xml:space="preserve">
+    <value>"{0}" non è un formato della pagina conosciuto.</value>
+  </data>
+  <data name="PostFieldNameEmpty" xml:space="preserve">
+    <value>Il nome di un campo POST è vuoto.</value>
+  </data>
+  <data name="PostFieldPathEmpty" xml:space="preserve">
+    <value>Il percorso del file di un campo POST è vuoto.</value>
+  </data>
+  <data name="PostFileFailed" xml:space="preserve">
+    <value>{0}: non è stato possibile leggere i file dei campi POST: {1}</value>
+  </data>
+  <data name="PrintFailed" xml:space="preserve">
+    <value>Impossibile stampare {0}: {1}</value>
+  </data>
+  <data name="PrintFontCheckFailed" xml:space="preserve">
+    <value>Impossibile verificare i caratteri del PDF di {0}: {1}</value>
+  </data>
+  <data name="PrintNoContentArea" xml:space="preserve">
+    <value>Impossibile stampare {0}: con l'intestazione e il piè di pagina, i margini superiore e inferiore ({1:0.##} pt e {2:0.##} pt) non lasciano spazio al contenuto in una pagina alta {3:0.##} pt.</value>
+  </data>
+  <data name="PrintNoFonts" xml:space="preserve">
+    <value>Il PDF di {0} non contiene testo, anche se la pagina ha testo visibile: probabilmente nel sistema non è installato alcun carattere.</value>
+  </data>
+  <data name="PrintPageSizeFailed" xml:space="preserve">
+    <value>Impossibile applicare il formato e i margini della pagina a {0}, che potrebbe essere stampata con l'orientamento e i margini dei suoi fogli di stile: {1}</value>
+  </data>
+  <data name="PrintPageSizeNotFirst" xml:space="preserve">
+    <value>Impossibile aggiungere il formato e i margini della pagina prima dei fogli di stile di {0}, probabilmente per la sua Content Security Policy: alcune sue regole @page importanti potrebbero ancora decidere l'orientamento o i margini.</value>
+  </data>
+  <data name="ResourceError" xml:space="preserve">
+    <value>non è stato possibile caricare la risorsa {0} ({1})</value>
+  </data>
+  <data name="ResourceLoadFailed" xml:space="preserve">
+    <value>{0}: non è stato possibile caricare la risorsa {1} ({2}); la pagina viene stampata senza.</value>
+  </data>
+  <data name="RunScriptFailed" xml:space="preserve">
+    <value>Errore nello script {0}: {1}</value>
+  </data>
+  <data name="SmartWidthLimitReached" xml:space="preserve">
+    <value>Il contenuto di {0} è più largo della dimensione massima di {1} pixel: l'immagine è tagliata a {1} pixel.</value>
+  </data>
+  <data name="SmartWidthNotStable" xml:space="preserve">
+    <value>La larghezza di {0} non si è stabilizzata dopo {1} allargamenti della finestra: l'immagine è larga {2} pixel e il contenuto oltre è tagliato.</value>
+  </data>
+  <data name="TableOfContentsDescription" xml:space="preserve">
+    <value>sommario</value>
+  </data>
+  <data name="TableOfContentsTitle" xml:space="preserve">
+    <value>Sommario</value>
+  </data>
+  <data name="TocDefaultStyleSheet" xml:space="preserve">
+    <value>il foglio predefinito</value>
+  </data>
+  <data name="TocNotStable" xml:space="preserve">
+    <value>Il numero delle pagine dei sommari non si è stabilizzato dopo {0} passate: i loro numeri di pagina possono essere errati.</value>
+  </data>
+  <data name="TocPagesChanged" xml:space="preserve">
+    <value>Il sommario {0} del documento ha {2} pagine invece di {1}: i sommari si generano di nuovo.</value>
+  </data>
+  <data name="TocStyleSheetFailed" xml:space="preserve">
+    <value>Impossibile caricare il foglio XSL {0}: {1}</value>
+  </data>
+  <data name="TocTransformFailed" xml:space="preserve">
+    <value>Impossibile generare il sommario con {0}: {1}</value>
+  </data>
+  <data name="UserStyleSheetFailed" xml:space="preserve">
+    <value>Impossibile applicare il foglio di stile utente {0}: {1}</value>
+  </data>
+  <data name="ViewportSizeInvalid" xml:space="preserve">
+    <value>"{0}" non è una dimensione valida della finestra: indicare larghezza x altezza in pixel, per esempio 1280x1024.</value>
+  </data>
+  <data name="ViewportSizeNotPositive" xml:space="preserve">
+    <value>La larghezza e l'altezza della finestra devono essere maggiori di zero.</value>
+  </data>
+</root>

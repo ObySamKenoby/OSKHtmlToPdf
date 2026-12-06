@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Certificate</title>
+</head>
+<body>
+    <p>CERTIFICATE-PAGE</p>
+    <!-- Image and frame of the HTTPS server given in the query, ?base=https://localhost:port/&tag=unique-text: the test HTTPS
+         server has a port of its own, known only when the test runs -->
+    <script>
+        var parameters = new URLSearchParams(location.search);
+        var base       = parameters.get("base");
+        var tag        = parameters.get("tag");
+
+        document.write("<img src='" + base + "Loading/image.svg?" + tag + "' width='60' height='30' alt=''>"
+            + "<iframe src='" + base + "Loading/page.html?" + tag + "'></iframe>");
+    </script>
+</body>
+</html>

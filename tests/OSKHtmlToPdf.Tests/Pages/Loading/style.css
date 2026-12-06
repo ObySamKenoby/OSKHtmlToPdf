@@ -1,0 +1,8 @@
+/* Read by the tests to verify that the relative style sheet was loaded */
+:root {
+    --css-loaded: yes;
+}
+
+body {
+    margin: 0;
+}

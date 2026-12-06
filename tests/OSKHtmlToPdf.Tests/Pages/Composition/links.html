@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Internal links</title>
+    <style>
+        html, body { margin: 0; padding: 0; }
+        body { font: 20px/1 sans-serif; }
+        section { break-after: page; }
+        section:last-child { break-after: auto; }
+        .spacer { height: 200px; }
+        p, h2, table { margin: 0 0 20px 0; }
+        h2 { font-size: 20px; }
+        td { padding: 0; }
+    </style>
+</head>
+<body>
+    <section>
+        <p>LINKSTOKEN</p>
+        <p><a href="#heading">LINKTOHEADING</a></p>
+        <p><a href="#named">LINKTONAMED</a></p>
+        <p><a href="#emptyid">LINKTOEMPTYID</a></p>
+        <p><a href="#row">LINKTOROW</a></p>
+        <p><a href="#missing">LINKTOMISSING</a></p>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <h2 id="heading">HEADINGTOKEN</h2>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <a name="named"></a>
+        <p>NAMEDTOKEN</p>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <a id="emptyid"></a>
+        <p>EMPTYIDTOKEN</p>
+    </section>
+    <section>
+        <div class="spacer"></div>
+        <table>
+            <tr id="row"><td>ROWTOKEN</td></tr>
+        </table>
+    </section>
+</body>
+</html>
