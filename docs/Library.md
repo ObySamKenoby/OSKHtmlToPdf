@@ -1,6 +1,6 @@
 # Library
 
-The NuGet package `OSKHtmlToPdf` targets .NET Standard 2.0, so it can be used from .NET Framework and from .NET; it is tested
+The NuGet package `OSKSoft.OSKHtmlToPdf` targets .NET Standard 2.0, so it can be used from .NET Framework and from .NET; it is tested
 with .NET Framework 4.8 and .NET 10. This document describes its main types; every public member has XML documentation,
 shown by the editor.
 

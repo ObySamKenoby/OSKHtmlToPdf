@@ -1,31 +1,29 @@
 <Project>
-    <!-- Package versions of the whole solution: the .csproj files contain only PackageReference Include, without Version -->
-
-    <PropertyGroup>
-        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    </PropertyGroup>
-
-    <!-- Library -->
-    <ItemGroup>
-        <PackageVersion Include="PuppeteerSharp"                    Version="26.0.0" />
-        <!-- Exact version: from 6.5.0 PDFsharp is licensed under AGPL-3.0 -->
-        <PackageVersion Include="PDFsharp"                          Version="[6.2.4]" />
-        <!-- Direct reference that replaces the vulnerable 8.0.1 brought by PDFsharp -->
-        <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="8.0.2" />
-        <!-- Direct reference: IAsyncDisposable of BrowserHost on netstandard2.0; PuppeteerSharp brings it only to the
+  <!-- Package versions of the whole solution: the .csproj files contain only PackageReference Include, without Version -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <!-- Library -->
+  <ItemGroup>
+    <PackageVersion Include="PuppeteerSharp" Version="26.1.0" />
+    <!-- Exact version: from 6.5.0 PDFsharp is licensed under AGPL-3.0 -->
+    <PackageVersion Include="PDFsharp" Version="[6.2.4]" />
+    <!-- Direct reference that replaces the vulnerable 8.0.1 brought by PDFsharp -->
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="8.0.2" />
+    <!-- Direct reference: IAsyncDisposable of BrowserHost on netstandard2.0; PuppeteerSharp brings it only to the
              frameworks without the type, so the consumers on .NET 8 and later would miss the type forwarding assembly -->
-        <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces"     Version="10.0.12" />
-    </ItemGroup>
-
-    <!-- Command line program -->
-    <ItemGroup>
-        <PackageVersion Include="OSKHelpers"                        Version="2.1.3" />
-    </ItemGroup>
-
-    <!-- Tests -->
-    <ItemGroup>
-        <PackageVersion Include="MSTest"                            Version="4.5.3" />
-        <!-- Reading of the produced PDFs in the tests only: not distributed with the library -->
-        <PackageVersion Include="PdfPig"                            Version="0.1.16" />
-    </ItemGroup>
+    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" />
+    <!-- Direct reference that replaces the vulnerable 10.0.12 brought by PuppeteerSharp -->
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
+  </ItemGroup>
+  <!-- Command line program -->
+  <ItemGroup>
+    <PackageVersion Include="OSKHelpers" Version="2.1.4" />
+  </ItemGroup>
+  <!-- Tests -->
+  <ItemGroup>
+    <PackageVersion Include="MSTest" Version="4.5.3" />
+    <!-- Reading of the produced PDFs in the tests only: not distributed with the library -->
+    <PackageVersion Include="PdfPig" Version="0.1.16" />
+  </ItemGroup>
 </Project>

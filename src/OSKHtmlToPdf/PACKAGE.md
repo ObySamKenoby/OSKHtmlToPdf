@@ -1,4 +1,4 @@
-# OSKHtmlToPdf
+# OSKSoft.OSKHtmlToPdf
 
 A .NET Standard 2.0 library that converts HTML pages to PDF documents and to PNG, JPEG or WebP images, using a headless
 Chromium-based browser for rendering. On top of a single browser print it composes documents made of several pages, cover pages

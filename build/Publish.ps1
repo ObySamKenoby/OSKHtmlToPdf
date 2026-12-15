@@ -8,7 +8,7 @@
     1. the check of the notices (build/Check-Notices.ps1), with the notices of the runtime packs of the self-contained
        executables, which are restored first because they change with the SDK;
     2. the Release build of the solution and, with -RunTests, its tests;
-    3. the packages: library (.nupkg and .snupkg) and dotnet tool (OSKHtmlToPdf.Cli, command "oskhtmltopdf");
+    3. the packages: library (.nupkg and .snupkg) and dotnet tool (OSKSoft.OSKHtmlToPdf.Cli, command "oskhtmltopdf");
     4. the executables:
        - oskhtmltopdf-<version>-win-net48.zip: framework-dependent output of net48, with OSKHtmlToPdf.Cli.exe and its
          .exe.config renamed to oskhtmltopdf.exe and oskhtmltopdf.exe.config (the .NET Framework reads the binding redirects

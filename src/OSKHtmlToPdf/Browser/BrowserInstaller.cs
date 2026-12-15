@@ -22,7 +22,7 @@ namespace OSKHtmlToPdf.Browser
         /// <summary>
         /// Build of chrome-headless-shell (Chrome for Testing) pinned by the library, updated with each release after the tests
         /// </summary>
-        public const string BUILDID = "158.0.8127.107";
+        public const string BUILDID = "159.0.8154.59";
 
         private const string CACHEFOLDER    = "OSKHtmlToPdf";
         private const string BROWSERSFOLDER = "Browsers";

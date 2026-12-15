@@ -3,7 +3,7 @@
 A .NET library and a command line program that convert HTML pages to PDF documents and to PNG, JPEG or WebP images, using a
 headless Chromium-based browser for rendering.
 
-Current version: **0.9.0**, the first public release. The changes of each version are in [CHANGELOG.md](CHANGELOG.md).
+Current version: **0.9.1**. The changes of each version are in [CHANGELOG.md](CHANGELOG.md).
 
 ## Features
 
@@ -58,16 +58,16 @@ cd oskhtmltopdf-<version>-linux-x64
 
 On arm64 (64-bit system) use `oskhtmltopdf-<version>-linux-arm64.tar.gz`.
 
-**.NET tool** (package `OSKHtmlToPdf.Cli`, command `oskhtmltopdf`):
+**.NET tool** (package `OSKSoft.OSKHtmlToPdf.Cli`, command `oskhtmltopdf`):
 
 ```
-dotnet tool install --global OSKHtmlToPdf.Cli
+dotnet tool install --global OSKSoft.OSKHtmlToPdf.Cli
 ```
 
 **Library**:
 
 ```
-dotnet add package OSKHtmlToPdf
+dotnet add package OSKSoft.OSKHtmlToPdf
 ```
 
 The library is signed with a strong name. Its symbols are published as a `.snupkg` package, with the sources embedded.
@@ -90,7 +90,7 @@ The browser is searched in this order; the first one found is used:
 4. Chrome, Edge or Chromium installed in the standard folders of the system (Windows: program folders and user folders; Linux:
    folders of the `PATH`; macOS: `/Applications`).
 
-The tested build, `chrome-headless-shell` 158.0.8127.107 in version 0.9.0, is shown by `oskhtmltopdf --version` and by
+The tested build, `chrome-headless-shell` 159.0.8154.59 in version 0.9.1, is shown by `oskhtmltopdf --version` and by
 `BrowserInstaller.BUILDID`; it is updated with each release of OSKHtmlToPdf. Another browser or version usually works, but can
 give a slightly different result.
 
@@ -103,16 +103,16 @@ copy the tested build by hand:
 
    | Platform    | Archive                                                                                                         | Folder of the build              |
    | ---         | ---                                                                                                             | ---                              |
-   | Windows x64 | https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/win64/chrome-headless-shell-win64.zip    | `Win64-158.0.8127.107`           |
-   | Linux x64   | https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/linux64/chrome-headless-shell-linux64.zip | `Linux-158.0.8127.107`          |
-   | Linux arm64 | https://storage.googleapis.com/chrome-for-testing-public/158.0.8127.107/linux-arm64/chrome-headless-shell-linux-arm64.zip | `LinuxArm64-158.0.8127.107` |
+   | Windows x64 | https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/win64/chrome-headless-shell-win64.zip    | `Win64-159.0.8154.59`           |
+   | Linux x64   | https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/linux64/chrome-headless-shell-linux64.zip | `Linux-159.0.8154.59`          |
+   | Linux arm64 | https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.59/linux-arm64/chrome-headless-shell-linux-arm64.zip | `LinuxArm64-159.0.8154.59` |
 
 2. Copy the archive to the computer of the conversions and extract it into the folder of the build, inside
    `OSKHtmlToPdf/Browsers/ChromeHeadlessShell` in the local application data of the user that runs the conversions. The archive
    contains a folder (e.g. `chrome-headless-shell-win64`) that must stay as it is. Windows (PowerShell):
 
    ```
-   $folder = "$env:LOCALAPPDATA\OSKHtmlToPdf\Browsers\ChromeHeadlessShell\Win64-158.0.8127.107"
+   $folder = "$env:LOCALAPPDATA\OSKHtmlToPdf\Browsers\ChromeHeadlessShell\Win64-159.0.8154.59"
    New-Item -ItemType Directory -Force $folder
    Expand-Archive chrome-headless-shell-win64.zip -DestinationPath $folder
    ```
@@ -120,7 +120,7 @@ copy the tested build by hand:
    Linux x64 (the `unzip` package keeps the permissions of the executables; on arm64 use the names of the table):
 
    ```
-   folder=~/.local/share/OSKHtmlToPdf/Browsers/ChromeHeadlessShell/Linux-158.0.8127.107
+   folder=~/.local/share/OSKHtmlToPdf/Browsers/ChromeHeadlessShell/Linux-159.0.8154.59
    mkdir -p "$folder"
    unzip chrome-headless-shell-linux64.zip -d "$folder"
    ```
@@ -133,7 +133,7 @@ The browser can also be extracted into any other folder and given with `--browse
 `OSKHTMLTOPDF_BROWSER` (path of `chrome-headless-shell.exe` or `chrome-headless-shell`). On Windows, without the tested build,
 an installed Google Chrome or Microsoft Edge, always present, is used.
 
-For a later version of OSKHtmlToPdf, replace `158.0.8127.107` with the build shown by `oskhtmltopdf --version`.
+For a later version of OSKHtmlToPdf, replace `159.0.8154.59` with the build shown by `oskhtmltopdf --version`.
 
 ## Quick start
 
@@ -174,19 +174,22 @@ See [docs/Library.md](docs/Library.md).
 
 ## Linux
 
-The browser needs some system libraries and at least one font. On Ubuntu 24.04:
+The browser needs some system libraries, at least one font and the configuration of the fonts. On Ubuntu 24.04:
 
 ```
 sudo apt-get install libasound2t64 libatk-bridge2.0-0t64 libatk1.0-0t64 libatspi2.0-0t64 libdbus-1-3 libexpat1 libgbm1 \
     libglib2.0-0t64 libnspr4 libnss3 libx11-6 libxcb1 libxcomposite1 libxdamage1 libxext6 libxfixes3 libxkbcommon0 \
-    libxrandr2 fonts-liberation
+    libxrandr2 fontconfig-config fonts-liberation
 ```
 
 On Debian and older Ubuntu versions the package names have no `t64` suffix (e.g. `libasound2`).
 
 - **Fonts**: without any font, the browser prints PDFs without text, with no error (OSKHtmlToPdf gives a warning).
   `fonts-liberation` covers Latin, Greek and Cyrillic scripts and replaces Arial, Times New Roman and Courier New with
-  metrically compatible fonts. Other scripts need their own fonts, e.g. `fonts-noto-cjk` for Chinese, Japanese and Korean:
+  metrically compatible fonts. The replacement needs the rules in `/etc/fonts`, installed by `fontconfig-config`, which no
+  other package of the list installs: without them, the browser draws all the text in Liberation Mono, Arial and Times New
+  Roman included, with no error or warning. Desktop systems usually have the package already, minimal systems and container
+  images often do not. Other scripts need their own fonts, e.g. `fonts-noto-cjk` for Chinese, Japanese and Korean:
   otherwise their characters are drawn as boxes.
 - **Single-file executable**: it also needs `libicu` (e.g. `libicu74` on Ubuntu 24.04) and `ca-certificates`, used by
   `install-browser` to download the browser.

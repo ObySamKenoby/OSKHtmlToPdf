@@ -3,8 +3,8 @@
 # build/Test-Install.ps1 extracts the archive and installs the browser from scratch at every run.
 FROM ubuntu:24.04
 
-# System libraries of chrome-headless-shell and a font (README, section Linux), libicu and ca-certificates for the single-file
-# executable
+# System libraries of chrome-headless-shell, a font and the configuration of fontconfig (README, section Linux), libicu and
+# ca-certificates for the single-file executable
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         libasound2t64 \
@@ -25,6 +25,7 @@ RUN apt-get update \
         libxfixes3 \
         libxkbcommon0 \
         libxrandr2 \
+        fontconfig-config \
         fonts-liberation \
         libicu74 \
         ca-certificates \

@@ -502,7 +502,7 @@ namespace OSKHtmlToPdf.Tests
                 foreach (var letter in left.Letters)
                 {
                     var fontName = letter.FontName ?? string.Empty;
-                    Assert.IsTrue(fontName.Contains("Arial") || fontName.Contains("Liberation"), fontName);
+                    Assert.IsTrue(fontName.Contains("Arial") || fontName.Contains("LiberationSans"), fontName);
                     Assert.AreEqual(header.FontSize, letter.PointSize, FONTSIZETOLERANCE);
                 }
             }

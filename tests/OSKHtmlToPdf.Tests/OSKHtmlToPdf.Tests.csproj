@@ -13,6 +13,7 @@
     <ItemGroup>
         <PackageReference Include="MSTest" />
         <PackageReference Include="PdfPig" />
+        <PackageReference Include="System.Text.Json" />
     </ItemGroup>
 
     <ItemGroup>

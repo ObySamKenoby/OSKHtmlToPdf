@@ -4,7 +4,7 @@
 
 .DESCRIPTION
     Builds the image in build/LinuxTests (SDK of .NET 10 on Ubuntu 24.04, system libraries of chrome-headless-shell,
-    fonts-liberation, qpdf, unprivileged user), then in a new container:
+    fontconfig-config, fonts-liberation, qpdf, unprivileged user), then in a new container:
 
     1. extracts a copy of the sources: the tracked and the new files not ignored by Git. The working copy is not mounted, so
        bin and obj are not shared with Windows;

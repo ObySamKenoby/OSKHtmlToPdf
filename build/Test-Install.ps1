@@ -59,7 +59,7 @@ param(
 $ErrorActionPreference = 'Stop'
 
 $COMMANDNAME     = 'oskhtmltopdf'
-$TOOLPACKAGE     = 'OSKHtmlToPdf.Cli'
+$TOOLPACKAGE     = 'OSKSoft.OSKHtmlToPdf.Cli'
 $INSTALLIMAGE    = 'oskhtmltopdf-install-tests'
 $SDKIMAGE        = 'oskhtmltopdf-linux-tests'
 $LINUXRUNTIME    = 'linux-x64'

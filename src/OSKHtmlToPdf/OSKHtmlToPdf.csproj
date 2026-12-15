@@ -3,7 +3,8 @@
     <PropertyGroup>
         <TargetFramework>netstandard2.0</TargetFramework>
         <IsPackable>true</IsPackable>
-        <PackageId>OSKHtmlToPdf</PackageId>
+        <!-- The package ID has the prefix of the publisher; assembly, namespaces and project keep the name OSKHtmlToPdf -->
+        <PackageId>OSKSoft.OSKHtmlToPdf</PackageId>
         <Description>Converts HTML pages to PDF documents and images with headless Chromium: multiple objects, headers and footers, outlines and tables of contents.</Description>
         <PackageTags>html;pdf;converter;chromium;headless;puppeteer</PackageTags>
 
@@ -17,6 +18,7 @@
         <PackageReference Include="PDFsharp" />
         <PackageReference Include="System.Security.Cryptography.Pkcs" />
         <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+        <PackageReference Include="System.Text.Json" />
     </ItemGroup>
 
     <ItemGroup>

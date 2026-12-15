@@ -118,7 +118,7 @@ $ErrorActionPreference = 'Stop'
 [System.Globalization.CultureInfo]::CurrentCulture = [System.Globalization.CultureInfo]::InvariantCulture
 
 $COMMANDNAME       = 'oskhtmltopdf'
-$TOOLPACKAGE       = 'OSKHtmlToPdf.Cli'
+$TOOLPACKAGE       = 'OSKSoft.OSKHtmlToPdf.Cli'
 $NUGETORG          = 'https://api.nuget.org/v3/index.json'
 $SAMPLEINTERVAL    = 25
 $NETSAMPLEEVERY    = 4

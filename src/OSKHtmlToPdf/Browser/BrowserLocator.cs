@@ -25,6 +25,11 @@ namespace OSKHtmlToPdf.Browser
         /// </summary>
         private const string HEADLESSSHELLNAME = "chrome-headless-shell";
 
+        /// <summary>
+        /// File name, without extension, of the Edge executable on Windows
+        /// </summary>
+        private const string EDGENAME = "msedge";
+
         private const char   WINDOWSSEPARATOR     = '\\';
         private const char   UNIXSEPARATOR        = '/';
         private const char   UNIXPATHSEPARATOR    = ':';
@@ -200,6 +205,14 @@ namespace OSKHtmlToPdf.Browser
 
             return result;
         }
+
+        /// <summary>
+        /// Tells whether the executable is Edge for Windows, which needs its own argument to stay in the started process
+        /// </summary>
+        /// <param name="executablePath">Path of the browser executable</param>
+        /// <returns>True if the executable is Edge for Windows</returns>
+        public static bool IsEdge(string executablePath)
+            => string.Equals(GetFileNameWithoutExtension(executablePath), EDGENAME, StringComparison.OrdinalIgnoreCase);
 
         /// <summary>
         /// Returns the current operating system among those with a known list of installed browsers

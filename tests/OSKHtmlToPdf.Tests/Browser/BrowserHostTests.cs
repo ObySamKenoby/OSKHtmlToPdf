@@ -27,11 +27,6 @@ namespace OSKHtmlToPdf.Tests.Browser
         #region Constants
 
         /// <summary>
-        /// Major version of the pinned build, as reported by the browser (product/version)
-        /// </summary>
-        private const string PINNEDMAJORVERSION = "/158.";
-
-        /// <summary>
         /// Time allowed to the processes of the browser to end after the host is disposed
         /// </summary>
         private const int PROCESSEXITTIMEOUTMILLISECONDS = 10000;
@@ -44,6 +39,11 @@ namespace OSKHtmlToPdf.Tests.Browser
         private const int    POLLINTERVALMILLISECONDS = 100;
         private const string COOKIEDOMAIN             = "example.com";
         private const string EDGEEXECUTABLE           = "msedge.exe";
+
+        /// <summary>
+        /// Executable without arguments of its own
+        /// </summary>
+        private const string SHELLPATH = "/cache/chrome-headless-shell";
 
         /// <summary>
         /// Argument that disables the checks of the access to the local network
@@ -66,8 +66,8 @@ namespace OSKHtmlToPdf.Tests.Browser
             options.Arguments.Add("--lang=it");
 
             // Act
-            var defaults  = BrowserHost.CreateArguments(new BrowserOptions());
-            var arguments = BrowserHost.CreateArguments(options);
+            var defaults  = BrowserHost.CreateArguments(new BrowserOptions(), SHELLPATH);
+            var arguments = BrowserHost.CreateArguments(options, SHELLPATH);
 
             // Assert
             Assert.IsEmpty(defaults);
@@ -96,7 +96,30 @@ namespace OSKHtmlToPdf.Tests.Browser
             }
 
             // Act
-            var arguments = BrowserHost.CreateArguments(options);
+            var arguments = BrowserHost.CreateArguments(options, SHELLPATH);
+
+            // Assert
+            Assert.AreEqual(expected, string.Join(" ", arguments));
+        }
+
+        /// <summary>
+        /// Edge gets the argument that keeps it in the started process, before the additional arguments; the other browsers do not
+        /// </summary>
+        /// <param name="path">Path of the executable</param>
+        /// <param name="expected">Expected arguments, separated by spaces</param>
+        [TestMethod]
+        [DataRow(@"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe", "--edge-skip-compat-layer-relaunch --lang=it")]
+        [DataRow(@"D:\Browsers\MSEdge.EXE", "--edge-skip-compat-layer-relaunch --lang=it")]
+        [DataRow(@"C:\Program Files\Google\Chrome\Application\chrome.exe", "--lang=it")]
+        [DataRow(SHELLPATH, "--lang=it")]
+        public void CreateArguments_Executable_AddsRelaunchArgumentOnlyForEdge(string path, string expected)
+        {
+            // Arrange
+            var options = new BrowserOptions();
+            options.Arguments.Add("--lang=it");
+
+            // Act
+            var arguments = BrowserHost.CreateArguments(options, path);
 
             // Assert
             Assert.AreEqual(expected, string.Join(" ", arguments));
@@ -206,7 +229,7 @@ namespace OSKHtmlToPdf.Tests.Browser
 
             if (host.Source == BrowserSource.Cache)
             {
-                Assert.Contains(PINNEDMAJORVERSION, host.Version);
+                Assert.EndsWith("/" + BrowserInstaller.BUILDID, host.Version);
             }
         }
 

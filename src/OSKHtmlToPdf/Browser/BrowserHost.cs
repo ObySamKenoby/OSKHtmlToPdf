@@ -29,6 +29,15 @@ namespace OSKHtmlToPdf.Browser
         private const string NOSANDBOXARGUMENT = "--no-sandbox";
 
         /// <summary>
+        /// Argument of Edge that keeps the browser in the started process
+        /// </summary>
+        /// <remarks>
+        /// Without it Edge 159 on Windows starts itself again in a new process and the first one ends with exit code 0: the launch
+        /// fails, and the new process stays open because nobody controls it.
+        /// </remarks>
+        private const string EDGENORELAUNCHARGUMENT = "--edge-skip-compat-layer-relaunch";
+
+        /// <summary>
         /// Argument of Chromium that disables features, followed by their names separated by commas
         /// </summary>
         private const string DISABLEFEATURESARGUMENT = "--disable-features=";
@@ -376,7 +385,7 @@ namespace OSKHtmlToPdf.Browser
             {
                 ExecutablePath = candidate.Path,
                 HeadlessMode   = BrowserLocator.GetHeadlessMode(candidate.Path),
-                Args             = CreateArguments(options).ToArray(),
+                Args             = CreateArguments(options, candidate.Path).ToArray(),
                 Timeout          = timeout,
                 WebSocketFactory = ConnectWebSocketAsync,
             };
@@ -418,18 +427,25 @@ namespace OSKHtmlToPdf.Browser
         }
 
         /// <summary>
-        /// Creates the command line arguments of the browser: sandbox, access to the local network and additional arguments
+        /// Creates the command line arguments of the browser: sandbox, relaunch of Edge, access to the local network and
+        /// additional arguments
         /// </summary>
         /// <param name="options">Browser options</param>
+        /// <param name="executablePath">Path of the browser executable</param>
         /// <returns>Arguments; the feature of the access to the local network is added to the last <c>--disable-features</c>
         /// argument of the options, because Chromium reads only the last one</returns>
-        internal static IReadOnlyList<string> CreateArguments(BrowserOptions options)
+        internal static IReadOnlyList<string> CreateArguments(BrowserOptions options, string executablePath)
         {
             var result = new List<string>();
 
             if (!options.Sandbox)
             {
                 result.Add(NOSANDBOXARGUMENT);
+            }
+
+            if (BrowserLocator.IsEdge(executablePath))
+            {
+                result.Add(EDGENORELAUNCHARGUMENT);
             }
 
             result.AddRange(options.Arguments);

@@ -1,9 +1,12 @@
-# Image of the tests on Linux x64: .NET SDK on Ubuntu 24.04, the system libraries of chrome-headless-shell, a font, qpdf and
-# an unprivileged user. The browser is not part of the image: build/Test-Linux.ps1 installs it from scratch at every run.
+# Image of the tests on Linux x64: .NET SDK on Ubuntu 24.04, the system libraries of chrome-headless-shell, a font with the
+# configuration of fontconfig, qpdf and an unprivileged user. The browser is not part of the image: build/Test-Linux.ps1
+# installs it from scratch at every run.
 FROM mcr.microsoft.com/dotnet/sdk:10.0
 
 # System libraries of chrome-headless-shell (Ubuntu 24.04 names, with the t64 suffix) and at least one font: without fonts
-# Chromium prints PDFs without text. qpdf checks the structure of the composed PDFs in the tests
+# Chromium prints PDFs without text. fontconfig-config installs /etc/fonts, with the rules that replace Arial and Times New
+# Roman with the Liberation fonts: without it Chromium prints all the text in Liberation Mono. qpdf checks the structure of
+# the composed PDFs in the tests
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         libasound2t64 \
@@ -24,6 +27,7 @@ RUN apt-get update \
         libxfixes3 \
         libxkbcommon0 \
         libxrandr2 \
+        fontconfig-config \
         fonts-liberation \
         qpdf \
     && rm -rf /var/lib/apt/lists/*

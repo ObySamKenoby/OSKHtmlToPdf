@@ -1,7 +1,36 @@
 # Changelog
 
-All notable changes to OSKHtmlToPdf are listed here. The library (`OSKHtmlToPdf`) and the command line program
-(`OSKHtmlToPdf.Cli`, command `oskhtmltopdf`) are released together, with the same version.
+All notable changes to OSKHtmlToPdf are listed here. The library (`OSKSoft.OSKHtmlToPdf`) and the command line program
+(`OSKSoft.OSKHtmlToPdf.Cli`, command `oskhtmltopdf`) are released together, with the same version.
+
+## 0.9.1
+
+### Changed
+
+- **New package IDs**: the NuGet packages are now `OSKSoft.OSKHtmlToPdf` (library, previously `OSKHtmlToPdf`) and
+  `OSKSoft.OSKHtmlToPdf.Cli` (.NET tool, previously `OSKHtmlToPdf.Cli`). Assemblies, namespaces and the `oskhtmltopdf`
+  command do not change: in a project, replace the package reference; for the tool, run
+  `dotnet tool uninstall --global OSKHtmlToPdf.Cli` before installing the new package.
+- The packages have an icon.
+
+### Fixed
+
+- The launch of Microsoft Edge 159 on Windows no longer fails with "The browser process exited with code 0".
+
+### Security
+
+- `System.Text.Json` updated to 10.0.16, which replaces the version 10.0.12 brought by PuppeteerSharp, affected by
+  [GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg) and
+  [GHSA-mr7c-36pq-2g89](https://github.com/advisories/GHSA-mr7c-36pq-2g89).
+
+### Dependencies
+
+- Tested browser build: `chrome-headless-shell` 159.0.8154.59; run `oskhtmltopdf install-browser` again after the update.
+- PuppeteerSharp 26.1.0, Microsoft.Bcl.AsyncInterfaces 10.0.16, OSKHelpers 2.1.4 (command line program).
+
+### Documentation
+
+- `fontconfig-config` added to the packages required on Linux.
 
 ## 0.9.0
 

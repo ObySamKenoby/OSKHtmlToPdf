@@ -14,7 +14,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="OSKHtmlToPdf" Version="$(OSKHtmlToPdfVersion)" />
+    <PackageReference Include="OSKSoft.OSKHtmlToPdf" Version="$(OSKHtmlToPdfVersion)" />
   </ItemGroup>
 
 </Project>

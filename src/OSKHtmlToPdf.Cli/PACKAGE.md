@@ -1,11 +1,11 @@
-# OSKHtmlToPdf.Cli
+# OSKSoft.OSKHtmlToPdf.Cli
 
 The `oskhtmltopdf` command as a .NET tool: converts HTML pages to PDF documents and to PNG, JPEG or WebP images with a headless
 Chromium-based browser. PDF documents can be made of several pages, cover pages and generated tables of contents, with headers
 and footers and an outline built from the headings. Requires .NET 10.
 
 ```
-dotnet tool install --global OSKHtmlToPdf.Cli
+dotnet tool install --global OSKSoft.OSKHtmlToPdf.Cli
 oskhtmltopdf install-browser
 oskhtmltopdf pdf https://example.com example.pdf
 oskhtmltopdf pdf --footer-center "[page]/[topage]" cover cover.html toc chapter1.html chapter2.html book.pdf
